@@ -389,4 +389,4 @@ Vous pouvez également gérer les libellés de version du fichier à partir du p
 
 
 
-**Rubrique parente :**[ Gérer le contenu](authoring.md)
+**Rubrique parente :**&#x200B;[&#x200B; Gérer le contenu](authoring.md)
