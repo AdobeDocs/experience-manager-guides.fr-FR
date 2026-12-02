@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # Gestion des fichiers et des dossiers {#id2116G0L08XA}
@@ -33,31 +33,31 @@ Cette section explique comment Adobe Experience Manager Guides gère les opérat
 
 ## Copier/coller des fichiers
 
-**Si le fichier a un nom lisible par l’utilisateur**
+**Si le fichier a un nom lisible par l&#39;homme**
 
-- *Si le fichier portant le même nom n’existe pas dans le dossier de destination* : une nouvelle copie du fichier est créée et un UUID lui est également attribué. Ici, le nom de fichier est identique au nom de fichier d’origine.
+- *Si le fichier portant le même nom n&#39;existe pas dans le dossier de destination* : une nouvelle copie du fichier est créée et un UUID lui est également attribué. Ici, le nom de fichier est identique au nom de fichier d’origine.
 - *Si le fichier portant le même nom existe déjà dans le dossier de destination* : une nouvelle copie du fichier est créée avec un suffixe \(comme nom_fichier0.extension\). Un UUID est également attribué au fichier nouvellement créé.
 
 
 **Si le nom de fichier est basé sur un modèle UUID**
 
-- *Si le fichier portant le même nom n’existe pas dans le dossier de destination* : une nouvelle copie du fichier est créée et un nouvel UUID lui est également affecté au nouvel emplacement. Ici, le nom de fichier est identique à l’UUID.
+- *Si le fichier portant le même nom n&#39;existe pas dans le dossier de destination* : une nouvelle copie du fichier est créée et un nouvel UUID lui est également affecté au nouvel emplacement. Ici, le nom de fichier est identique à l’UUID.
 - *Si le fichier portant le même nom existe déjà dans le dossier de destination* : une nouvelle copie du fichier est créée et un nouvel UUID lui est également attribué. Le nom du fichier est identique à l’UUID.
 
 ## Copie et collage de dossiers
 
 **Copiez et collez un dossier au même emplacement**
 
-- *Le dossier contient des fichiers dont les noms sont lisibles par l’utilisateur* : une nouvelle copie du dossier est créée avec un suffixe \(comme nom_dossier0\). Un nouvel UUID est également affecté aux fichiers dans le dossier . Toutefois, les noms des fichiers ne changent pas.
+- *Le dossier contient des fichiers dont les noms sont lisibles par l&#39;utilisateur* : une nouvelle copie du dossier est créée avec un suffixe \(comme nom_dossier0\). Un nouvel UUID est également affecté aux fichiers dans le dossier . Toutefois, les noms des fichiers ne changent pas.
 
 - *Le dossier contient des fichiers dont les noms sont basés sur un modèle UUID* : une nouvelle copie du dossier est créée avec un suffixe \(comme foldername0\). Un nouvel UUID est également attribué à tous les fichiers du nouveau dossier. Les noms de fichiers sont également modifiés ; ils sont identiques au nouvel UUID.
 
 
 **Copiez et collez un dossier à un autre emplacement**
 
-- *Le dossier contient des fichiers dont les noms sont lisibles par l’utilisateur* : une nouvelle copie du dossier est créée et un nouvel UUID est également affecté à tous les fichiers du dossier au nouvel emplacement. Ici, les noms de dossier ou de fichier ne changent pas.
+- *Le dossier contient des fichiers dont les noms sont lisibles par l&#39;utilisateur* : une nouvelle copie du dossier est créée et un nouvel UUID est également attribué à tous les fichiers du dossier au nouvel emplacement. Ici, les noms de dossier ou de fichier ne changent pas.
 
-- *Le dossier contient des fichiers dont les noms reposent sur un modèle UUID* : une nouvelle copie du dossier est créée avec le même nom que le dossier d’origine. Un nouvel UUID est également attribué à tous les fichiers du nouveau dossier. Les noms de fichiers sont également modifiés ; ils sont identiques au nouvel UUID.
+- *Le dossier contient des fichiers dont les noms sont basés sur un modèle UUID* : une nouvelle copie du dossier est créée avec le même nom que le dossier d’origine. Un nouvel UUID est également attribué à tous les fichiers du nouveau dossier. Les noms de fichiers sont également modifiés ; ils sont identiques au nouvel UUID.
 
 **Message de succès et notification**
 
@@ -74,50 +74,49 @@ Une fois l’opération terminée, une notification de succès ou d’échec est
 
 **Glisser-déposer avec des noms de fichier lisibles**
 
-- *Glisser-déposer au même emplacement* : les options suivantes vous sont proposées : **Remplacer le(s) fichier(s) existant(s)**, **Conserver le(s) fichier(s)\(s) à la fois**.
+- *Effectuez un glisser-déposer au même emplacement* : les options suivantes vous sont proposées : **Écraser le(s) fichier(s) existant\**, **Conserver le(s) fichier(s)\**.
 
   ![](images/uuid-human-readable-drag-drop-same-location.PNG){width="650" align="center"}
 
-  Si vous sélectionnez l’option **Remplacer le ou les fichiers existants\(s\)**, le fichier en cours de chargement remplace la version de travail actuelle du fichier existant à l’emplacement d’origine. L&#39;UUID n&#39;est pas créé ni modifié.
+  Si vous choisissez l’option **Écraser le(s) fichier(s) existant(s)\**, le fichier en cours de chargement remplace la version de travail actuelle du fichier existant à l’emplacement d’origine. L&#39;UUID n&#39;est pas créé ni modifié.
 
   Si vous choisissez l’option **Conserver les deux fichiers\(s\)**, une nouvelle copie du fichier est créée avec un suffixe \(comme nom_fichier0.extension\). Un nouvel UUID est également affecté au fichier nouvellement copié.
 
-  Avec l’option Remplacer le(s) fichier(s) existant(s) , si vous choisissez de créer une version à partir de la copie de travail existante, une nouvelle version de la copie de travail du document est également créée.
-
   >[!NOTE]
   >
-  > La fonction **Créer une version pour le fichier téléchargé** doit être activée par votre administrateur. Si cette fonctionnalité est activée, une nouvelle version du fichier chargé est créée. Si vous désélectionnez cette option, aucune version du fichier chargé n’est créée. Pour plus d’informations, consultez la section *Créer une nouvelle version du fichier téléchargé* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+  ><i>Remarque : une nouvelle version sera créée pour le fichier chargé.</i> Un message s&#39;affiche lorsque votre administrateur active la fonction **Créer une nouvelle version du fichier téléchargé (create.ver.new.content)**. Lorsque cette fonctionnalité est activée, une nouvelle version est créée pour le fichier chargé. Pour plus d&#39;informations, consultez la section [Créer une nouvelle version pour le fichier téléchargé](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) de l&#39;article Gestion des versions.
+
 
   Si un fichier est déjà extrait pour des modifications par un autre utilisateur et que vous tentez de charger et de remplacer le fichier existant, il échoue et affiche une erreur.
 
   >[!NOTE]
   >
-  >La fonction **Remplacer le fichier extrait au chargement** doit être désactivée par votre administrateur. Si cette fonctionnalité est activée, vous pouvez remplacer les fichiers extraits. Si la fonction n&#39;est pas activée, un fichier extrait ne peut pas être remplacé. Pour plus d’informations, consultez la section *Remplacer le fichier extrait au chargement* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+  >La fonctionnalité **Remplacer le fichier extrait lors du chargement** doit être désactivée par votre administrateur. Si cette fonctionnalité est activée, vous pouvez remplacer les fichiers extraits. Si la fonction n&#39;est pas activée, un fichier extrait ne peut pas être remplacé. Pour plus d’informations, consultez la section [Remplacer le fichier extrait lors du chargement](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) de l’article Gestion des versions.
 
 
-- *Glisser-déposer des fichiers à un autre emplacement* : une nouvelle copie du fichier est créée et un nouvel UUID lui est également affecté au nouvel emplacement. Ici, le nom de fichier est identique au nom de fichier d’origine.
+- *Faites glisser et déposez des fichiers à un autre emplacement* : une nouvelle copie du fichier est créée et un nouvel UUID lui est également affecté au nouvel emplacement. Ici, le nom de fichier est identique au nom de fichier d’origine.
 
 
 **Glisser-déposer avec des noms de fichier basés sur un modèle UUID**
 
-*Glisser-déposer un fichier au même emplacement* : les options **Remplacer le(s) fichier(s) existant(s)\)** s’affichent.
+*Faites glisser et déposez un fichier au même emplacement* : les options suivantes vous sont proposées : **Remplacer le(s) fichier(s) existant(s)\**.
 
 ![](images/uuid-drag-drop-same-location.PNG){width="650" align="center"}
 
 Lorsque le fichier est remplacé, le nom du fichier ou son UUID ne change pas.
 
-La fonction **Créer une version pour le fichier téléchargé** doit être activée par votre administrateur. Si cette fonctionnalité est activée, une nouvelle version du fichier chargé est créée. Si vous désélectionnez cette option, aucune version du fichier chargé n’est créée. Pour plus d’informations, consultez la section *Créer une nouvelle version du fichier téléchargé* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+><i>Remarque : une nouvelle version sera créée pour le fichier chargé.</i> Un message s&#39;affiche lorsque votre administrateur active la fonction **Créer une nouvelle version du fichier téléchargé (create.ver.new.content)**. Lorsque cette fonctionnalité est activée, une nouvelle version est créée pour le fichier chargé. Pour plus d&#39;informations, consultez la section [Créer une nouvelle version pour le fichier téléchargé](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) de l&#39;article Gestion des versions.
 
 
-*Faites glisser et déposez le fichier à un autre emplacement* : les options suivantes vous sont proposées : **Remplacer le ou les fichiers existants\(s\)**, **Déplacer le ou les fichiers\(s) vers un nouvel emplacement**.
+*Faites glisser et déposez le fichier à un autre emplacement* : les options suivantes vous sont proposées : **Écraser le(s) fichier(s) existant\**, **Déplacer le(s) fichier(s)\(s) vers un nouvel emplacement**.
 
 ![](images/uuid-drag-drop-different-location.PNG){width="650" align="center"}
 
-Si vous sélectionnez l’option **Remplacer le ou les fichiers existants\(s\)**, le fichier en cours de chargement remplace le fichier existant à l’emplacement d’origine. L&#39;UUID n&#39;est pas créé ni modifié.
+Si vous choisissez l’option **Écraser le(s) fichier(s) existant(s)\**, le fichier en cours de chargement remplace le fichier existant à l’emplacement d’origine. L&#39;UUID n&#39;est pas créé ni modifié.
 
-Si vous sélectionnez l’option **Déplacer le(s) fichier(s) vers un nouvel emplacement**, le fichier existant est déplacé vers l’emplacement actuel, puis il est remplacé par le fichier en cours de chargement. Le déplacement d’un fichier vers le nouvel emplacement n’interrompt aucune référence existante vers le fichier ou à partir de ce dernier.
+Si vous choisissez l’option **Déplacer le(s) fichier(s) vers un nouvel emplacement**, le fichier existant est déplacé vers l’emplacement actuel, puis il est remplacé par le fichier en cours de chargement. Le déplacement d’un fichier vers le nouvel emplacement n’interrompt aucune référence existante vers le fichier ou à partir de ce dernier.
 
-Avec remplacer ou déplacer les fichiers, si vous choisissez l&#39;option de création d&#39;une version à partir de la copie existante, une nouvelle version de la copie de travail du document est créée ; le nouveau fichier est remplacé à l&#39;emplacement existant ou déplacé vers le nouvel emplacement.
+><i>Remarque : une nouvelle version sera créée pour le fichier chargé.</i> Un message s&#39;affiche lorsque votre administrateur active la fonction **Créer une nouvelle version du fichier téléchargé (create.ver.new.content)**. Lorsque cette fonctionnalité est activée, une nouvelle version est créée pour le fichier chargé. Pour plus d&#39;informations, consultez la section [Créer une nouvelle version pour le fichier téléchargé](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) de l&#39;article Gestion des versions.
 
 ## Déplacer des fichiers en bloc {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Vous devez tenir compte des points suivants avant d’exécuter le traitement pa
 
 Pour déplacer des fichiers en bloc, procédez comme suit :
 
-1. Sélectionnez le logo Adobe Experience Manager en haut et choisissez **Outils**.
-1. Sélectionnez **Guides** dans la liste des outils.
-1. Sélectionnez la mosaïque **Outil de déplacement en bloc**.
+1. Select le logo Adobe Experience Manager en haut et choisissez **Outils**.
+1. Select **Guides** dans la liste des outils.
+1. Select de la mosaïque **Outil de déplacement en bloc**.
 1. La page Outil de déplacement en bloc s’affiche en fonction de votre configuration. Fournissez les informations suivantes sur la page **Outil de déplacement en bloc** :
 
    <details>
@@ -162,29 +161,29 @@ Pour déplacer des fichiers en bloc, procédez comme suit :
    > Sélectionner <img src="images/info-icon.svg" width="25"> près de n’importe quel champ pour en savoir plus.
 
 
-   - **Ajouter un suffixe aux dossiers en double** : si vous déplacez des dossiers portant le même nom, vous devez sélectionner cette option. Par exemple, dans la capture d’écran précédente, le chemin **&#x200B;**&#x200B;contient le nom des dossiers à déplacer. Le dossier nommé topic existe à deux emplacements différents : test-A et test-B. Lorsque vous sélectionnez cette option, les dossiers sont déplacés avec succès. Le premier dossier déplacé sera nommé topic tandis que le deuxième dossier sera nommé topic0. L’opération de déplacement ajoute un suffixe dans la série séquentielle \(0, 1, 2, etc.\) aux dossiers portant le même nom.
+   - **Ajouter un suffixe aux dossiers en double** : si vous déplacez des dossiers portant le même nom, vous devez sélectionner cette option. Par exemple, dans la capture d’écran précédente, le **chemin Source** contient le nom des dossiers à déplacer. Le dossier nommé topic existe à deux emplacements différents : test-A et test-B. Lorsque vous sélectionnez cette option, les dossiers sont déplacés avec succès. Le premier dossier déplacé sera nommé topic tandis que le deuxième dossier sera nommé topic0. L’opération de déplacement ajoute un suffixe dans la série séquentielle \(0, 1, 2, etc.\) aux dossiers portant le même nom.
 
      Si vous déplacez des dossiers portant le même nom sans sélectionner cette option, l’opération est abandonnée avec un message.
 
    - **Chemin d’accès Source\(s\)** : indiquez l’emplacement des dossiers à déplacer.
 
-     - Sélectionnez **Parcourir le dossier**  <img src="images/browse-folder-icon.svg" width="25"> d’ouvrir la boîte de dialogue **Sélectionner le chemin**. Sélectionnez les dossiers à déplacer et choisissez **Sélectionner** pour terminer le processus. Vous pouvez sélectionner plusieurs dossiers placés à différents emplacements dans l’explorateur de chemins d’accès. Le chemin d’accès aux dossiers sélectionnés est conservé, ce qui vous permet de les consulter ou de les modifier facilement lorsque vous rouvrez la boîte de dialogue.
+     - **Dossier De Navigation De Select**  <img src="images/browse-folder-icon.svg" width="25"> pour ouvrir la boîte de dialogue **Chemin Select**. Select les dossiers à déplacer et choisissez **Select** pour terminer le processus. Vous pouvez sélectionner plusieurs dossiers placés à différents emplacements dans l’explorateur de chemins d’accès. Le chemin d’accès aux dossiers sélectionnés est conservé, ce qui vous permet de les consulter ou de les modifier facilement lorsque vous rouvrez la boîte de dialogue.
 
      - Vous pouvez également saisir ou copier et coller l’emplacement source. Appuyez sur Entrée pour ajouter le dossier à la liste.
 
        Les dossiers sélectionnés sont répertoriés avec leur chemin d’accès. Pointez sur la balise du dossier pour afficher le chemin d’accès complet.
-     - Vous pouvez également supprimer n’importe quel dossier en sélectionnant **Supprimer** <img src="images/remove-folder.svg" width="25"> près du dossier .
+     - Vous pouvez également supprimer n’importe quel dossier en sélectionnant **Supprimer** <img src="images/remove-folder.svg" width="25"> près du dossier.
 
 
    - **Chemin de destination** : indiquez l’emplacement où vous souhaitez déplacer les dossiers sources.
 
-     - Sélectionnez **Parcourir le dossier** <img src="images/browse-folder-icon.svg" width="25"> d’ouvrir la boîte de dialogue parcourir le fichier . Sélectionnez l’emplacement où vous souhaitez déplacer les dossiers sources. et sélectionnez Sélectionner pour terminer le processus.
+     - **Dossier De Navigation De Select** <img src="images/browse-folder-icon.svg" width="25"> pour ouvrir la boîte de dialogue parcourir le fichier. Select l’emplacement où vous souhaitez déplacer les dossiers sources. et choisissez Select pour terminer le processus.
      - Vous pouvez également saisir ou copier et coller le chemin de destination.
 
      Le dossier sélectionné s’affiche avec son chemin d’accès dans la zone de texte.
 
 
-   - Sélectionnez **Déplacement en bloc**.
+   - Select **Déplacement en bloc**.
 
      Le système commence à déplacer les fichiers de l’emplacement source vers l’emplacement de destination. Une fois le processus terminé, un résumé du processus de déplacement s’affiche à droite de la page.
 
@@ -206,7 +205,7 @@ Pour déplacer des fichiers en bloc, procédez comme suit :
    - **Intervalle de veille (secondes)** : indiquez le temps, en secondes, que le processus doit attendre avant de démarrer le lot suivant. Pendant cet intervalle de mise en veille, le système corrige les références aux fichiers déplacés et à partir de ces fichiers. L’intervalle de veille par défaut est de 60 secondes.
 
 
-   - **Ajouter un suffixe aux dossiers en double** : si vous déplacez des dossiers portant le même nom, vous devez sélectionner cette option. Par exemple, dans la capture d’écran précédente, le **Chemin** contient le nom des dossiers à déplacer. Le dossier nommé topic existe à deux emplacements différents : test-A et test-B. Lorsque vous sélectionnez cette option, les dossiers sont déplacés avec succès. Le premier dossier déplacé sera nommé topic tandis que le deuxième dossier sera nommé topic0. L’opération de déplacement ajoute un suffixe dans la série séquentielle \(0, 1, 2, etc.\) aux dossiers portant le même nom.
+   - **Ajouter un suffixe aux dossiers en double** : si vous déplacez des dossiers portant le même nom, vous devez sélectionner cette option. Par exemple, dans la capture d’écran précédente, le **chemin Source** contient le nom des dossiers à déplacer. Le dossier nommé topic existe à deux emplacements différents : test-A et test-B. Lorsque vous sélectionnez cette option, les dossiers sont déplacés avec succès. Le premier dossier déplacé sera nommé topic tandis que le deuxième dossier sera nommé topic0. L’opération de déplacement ajoute un suffixe dans la série séquentielle \(0, 1, 2, etc.\) aux dossiers portant le même nom.
 
      Si vous déplacez des dossiers portant le même nom sans sélectionner cette option, l’opération est abandonnée avec un message.
 
@@ -217,22 +216,22 @@ Pour déplacer des fichiers en bloc, procédez comme suit :
 
    - **Chemin d’accès Source\(s\)** : indiquez l’emplacement des dossiers à déplacer.
 
-     - Sélectionnez **Parcourir le dossier**  <img src="images/browse-folder-icon.svg" width="25"> d’ouvrir la boîte de dialogue **Sélectionner le chemin**. Sélectionnez les dossiers à déplacer et choisissez **Sélectionner** pour terminer le processus. Vous pouvez sélectionner plusieurs dossiers placés à différents emplacements dans l’explorateur de chemins d’accès. Le chemin d’accès aux dossiers sélectionnés est conservé, ce qui vous permet de les consulter ou de les modifier facilement lorsque vous rouvrez la boîte de dialogue.
+     - **Dossier De Navigation De Select**  <img src="images/browse-folder-icon.svg" width="25"> pour ouvrir la boîte de dialogue **Chemin Select**. Select les dossiers à déplacer et choisissez **Select** pour terminer le processus. Vous pouvez sélectionner plusieurs dossiers placés à différents emplacements dans l’explorateur de chemins d’accès. Le chemin d’accès aux dossiers sélectionnés est conservé, ce qui vous permet de les consulter ou de les modifier facilement lorsque vous rouvrez la boîte de dialogue.
 
      - Vous pouvez également saisir ou copier et coller l’emplacement source. Appuyez sur Entrée pour ajouter le dossier à la liste.
 
        Les dossiers sélectionnés sont répertoriés avec leur chemin d’accès. Pointez sur la balise du dossier pour afficher le chemin d’accès complet.
-     - Vous pouvez également supprimer n’importe quel dossier en sélectionnant **Supprimer** <img src="images/remove-folder.svg" width="25"> près du dossier .
+     - Vous pouvez également supprimer n’importe quel dossier en sélectionnant **Supprimer** <img src="images/remove-folder.svg" width="25"> près du dossier.
 
 
    - **Chemin de destination** : indiquez l’emplacement où vous souhaitez déplacer les dossiers sources.
 
-     - Sélectionnez **Parcourir le dossier** <img src="images/browse-folder-icon.svg" width="25"> d’ouvrir la boîte de dialogue parcourir le fichier . Sélectionnez l’emplacement où vous souhaitez déplacer les dossiers sources. et sélectionnez Sélectionner pour terminer le processus.
+     - **Dossier De Navigation De Select** <img src="images/browse-folder-icon.svg" width="25"> pour ouvrir la boîte de dialogue parcourir le fichier. Select l’emplacement où vous souhaitez déplacer les dossiers sources. et choisissez Select pour terminer le processus.
      - Vous pouvez également saisir ou copier et coller le chemin de destination.
 
        Le dossier sélectionné s’affiche avec son chemin d’accès dans la zone de texte.
 
-   - Sélectionnez **Déplacement en bloc**.
+   - Select **Déplacement en bloc**.
 
      Le système commence à déplacer les fichiers de l’emplacement source vers l’emplacement de destination. Une fois le processus terminé, un résumé du processus de déplacement s’affiche à droite de la page.
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -244,12 +243,12 @@ Par défaut, Adobe Experience Manager ne reconnaît pas le contenu DITA. Par con
 
 >[!NOTE]
 >
->Votre administrateur système peut configurer le composant de recherche **Élément DITA**, puis vous pouvez utiliser la fonction à partir de l’interface utilisateur d’Adobe Experience Manager Assets. Pour plus d’informations, consultez la section *Ajouter un composant de recherche d’élément DITA dans l’interface utilisateur d’Assets* dans Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+>Votre administrateur système peut configurer le composant de recherche **Élément DITA**, puis vous pouvez utiliser la fonctionnalité à partir de l’interface utilisateur d’Adobe Experience Manager Assets. Pour plus d’informations, *Ajoutez le composant de recherche d’éléments DITA dans la section UI Assets* dans Installer et configurer Adobe Experience Manager Guides as a Cloud Service.
 
 La fonction de recherche vous permet d’effectuer les opérations suivantes :
 
-- Rechercher du contenu DITA en fonction d&#39;une valeur d&#39;élément, par exemple `author`= xml
-- Recherchez du contenu DITA en fonction d&#39;une valeur d&#39;attribut, par exemple, `@platform`= windows
+- Recherchez du contenu DITA en fonction d&#39;une valeur d&#39;élément, par exemple `author`= xml.
+- Recherchez du contenu DITA en fonction d&#39;une valeur d&#39;attribut, par exemple `@platform`= windows
 - Utilisez une combinaison d&#39;élément DITA et de valeur d&#39;attribut ; par exemple, `author`= xml `AND` `@platform`= windows
 
 Pour rechercher du contenu DITA dans le référentiel Adobe Experience Manager, procédez comme suit :
@@ -264,17 +263,17 @@ Pour rechercher du contenu DITA dans le référentiel Adobe Experience Manager, 
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\(Facultatif\)* Dans le champ **Sélectionner le répertoire de recherche** recherchez l’emplacement dans lequel vous souhaitez effectuer une recherche.
+1. *\(Facultatif\)* Dans le champ **Répertoire de recherche Select**, recherchez l’emplacement dans lequel vous souhaitez effectuer une recherche.
 
-1. Dans le filtre **Élément DITA**, indiquez le **Nom de l’élément**, **Attribut** et une valeur que vous souhaitez rechercher. Par exemple, pour rechercher des documents dont `author` élément appartient `@type` créateur, vous devez fournir les informations comme illustré dans la capture d’écran suivante :
+1. Dans le filtre **Élément DITA**, fournissez **Nom de l&#39;élément**, **Attribut** et une valeur que vous souhaitez rechercher. Par exemple, pour rechercher des documents dont l’élément `author` est de l’auteur `@type`, vous devez fournir les informations comme illustré dans la capture d’écran suivante :
 
    ![](images/search-params.png){width="650" align="center"}
 
-   Les critères de recherche saisis dans le filtre **Élément DITA** s’affichent en haut de la barre de recherche. Les fichiers correspondant aux critères de recherche s’affichent dans la zone **Résultats de la recherche**.
+   Les critères de recherche saisis dans l&#39;élément **DITA** s&#39;affichent en haut de la barre de recherche. Les fichiers correspondant aux critères de recherche s’affichent dans la zone **Résultats de la recherche**.
 
    Tenez compte des points suivants lors de la spécification des critères de recherche :
 
-   - Pour rechercher une expression exacte, saisissez-la dans le champ Valeur entre guillemets `"`recherche d’expression`"`.
+   - Pour rechercher une expression exacte, saisissez-la dans le champ Valeur entre guillemets `"`recherche d&#39;expression`"`.
    - Vous pouvez ajouter jusqu&#39;à 3 critères de recherche d&#39;élément DITA.
    - Si vous spécifiez plusieurs critères de recherche, ils sont tous combinés à l’aide de la logique ET.
    - Vous ne pouvez pas utiliser de caractère générique dans vos critères de recherche. Par exemple, pour rechercher la plateforme \(attribute\) avec la valeur Windows, vous ne pouvez pas spécifier \*form ou Windows?s.
@@ -287,11 +286,11 @@ Effectuez les étapes suivantes pour rechercher des fichiers en fonction de leur
 
 1. Ouvrez l’interface utilisateur d’Assets.
 
-1. Sélectionnez **Filtrer** dans le rail de gauche.
+1. Select **Filtre** dans le rail de gauche.
 1. Saisissez votre mot-clé de recherche dans la barre de recherche.
 1. Appliquez les filtres requis à partir du rail de gauche.
 
-   Par exemple, vous pouvez appliquer le filtre **Statut de passage en caisse** pour afficher les rubriques extraites ou archivées. Vous pouvez affiner davantage cette liste en choisissant l&#39;utilisateur ou le groupe dans la liste Extrait par .
+   Par exemple, vous pouvez appliquer le filtre **État de passage en caisse** pour afficher les rubriques extraites ou archivées. Vous pouvez affiner davantage cette liste en choisissant l&#39;utilisateur ou le groupe dans la liste Extrait par .
 
    Le résultat de la recherche s’affiche.
 
@@ -307,7 +306,7 @@ Vous pouvez également supprimer des fichiers uniquement si vous appartenez à u
 
 >[!NOTE]
 >
-> Pour plus d’informations sur les configurations de la gestion des fichiers, consultez les sections *Empêcher la suppression des fichiers extraits* et *Empêcher la suppression des fichiers référencés* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+> Pour plus d’informations sur les configurations de la gestion des fichiers, consultez les sections *Empêcher la suppression des fichiers extraits* et *Empêcher la suppression des fichiers référencés* dans Installer et configurer Adobe Experience Manager Guides as a Cloud Service.
 
 Si votre administrateur a accordé l’autorisation de suppression de fichier à tous les utilisateurs, le message suivant s’affiche lorsque vous supprimez des fichiers contenant des références :
 
@@ -349,17 +348,17 @@ Pour afficher et gérer l&#39;historique des versions et les libellés d&#39;un 
    >
    > Pour les fichiers dont le rendu est impossible, une miniature ou un rendu disponible s’affiche dans l’éditeur. Si un aperçu n’est pas disponible, un message d’espace réservé approprié s’affiche.
 
-   Les informations de version actuelle du fichier sélectionné s’affichent dans la [Barre d’outils](./web-editor-toolbar.md).
+   Les informations de version actuelle du fichier sélectionné s&#39;affichent dans la [Barre d&#39;outils](./web-editor-toolbar.md).
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. Sélectionnez le menu déroulant **Menu** dans la barre d’outils, puis choisissez l’une des options suivantes :
+3. Select le menu déroulant **Menu** de la barre d’outils et sélectionnez l’une des options suivantes :
 
    - **Historique des versions** : ouvre la boîte de dialogue Historique des versions, dans laquelle vous pouvez afficher les versions disponibles du fichier, ainsi que les libellés et commentaires associés. Vous pouvez comparer des versions et revenir à une version antérieure.
 
-   - **Libellé de version** : ouvre la boîte de dialogue Libellé de version dans laquelle vous pouvez sélectionner une version dans la liste déroulante et afficher les libellés associés. Vous pouvez ajouter ou mettre à jour des libellés de version à l’aide des options disponibles. La boîte de dialogue affiche également un aperçu de la version de fichier sélectionnée, le cas échéant.
+   - **Libellé de version** : ouvre la boîte de dialogue Libellé de version, dans laquelle vous pouvez sélectionner une version dans la liste déroulante et afficher ses libellés associés. Vous pouvez ajouter ou mettre à jour des libellés de version à l’aide des options disponibles. La boîte de dialogue affiche également un aperçu de la version de fichier sélectionnée, le cas échéant.
 
-   Pour plus d’informations, consultez les sections Historique des versions et Libellés de version dans [Barre d’outils de l’éditeur](./web-editor-toolbar.md#menu-dropdown).
+   Pour plus d&#39;informations, consultez les sections Historique des versions et Libellés de version dans la barre d&#39;outils [de l&#39;éditeur](./web-editor-toolbar.md#menu-dropdown).
 
 4. Apportez les modifications requises aux libellés de version ou vérifiez les informations de version.
 
@@ -367,8 +366,8 @@ Pour afficher et gérer l&#39;historique des versions et les libellés d&#39;un 
 
 Pour afficher l&#39;historique des versions d&#39;un fichier non DITA, procédez comme suit :
 
-1. Accédez au fichier dans **l’interface utilisateur d’**.
-1. Sélectionnez le fichier pour lequel vous souhaitez afficher l’historique des versions.
+1. Accédez au fichier dans l’**interface utilisateur d’Assets**.
+1. Select fichier pour lequel vous souhaitez afficher l’historique des versions.
 1. Dans le rail de gauche, sélectionnez **Historique des versions** et sélectionnez une version.
 1. Vous pouvez également afficher les miniatures des différentes versions sous Historique des versions.
 
@@ -390,4 +389,4 @@ Vous pouvez également gérer les libellés de version du fichier à partir du p
 
 
 
-**Rubrique parente :**&#x200B;[&#x200B; Gérer le contenu](authoring.md)
+**Rubrique parente :**[ Gérer le contenu](authoring.md)
