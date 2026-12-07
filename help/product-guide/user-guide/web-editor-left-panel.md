@@ -177,7 +177,7 @@ Vous pouvez également sélectionner et lire un fichier audio ou vidéo dans l�
 la vue de la vidéo. Dans le menu contextuel, vous avez également les options de téléchargement et de modification de la lecture
 vitesse ou afficher l&#39;image en image.
 
-Select une carte et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la **Vue Carte**. Pour plus d’informations, consultez la description de la fonctionnalité **Vue Carte** dans le panneau de gauche. Select une rubrique et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la zone d&#39;édition de contenu [1. ](./web-editor-content-editing-area.md)La possibilité de naviguer et d’ouvrir un fichier directement depuis l’éditeur permet de gagner du temps et d’augmenter la productivité.
+Select une carte et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la **Vue Carte**. Pour plus d’informations, consultez la description de la fonctionnalité **Vue Carte** dans le panneau de gauche. Select une rubrique et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la zone d&#39;édition de contenu [1. &#x200B;](./web-editor-content-editing-area.md)La possibilité de naviguer et d’ouvrir un fichier directement depuis l’éditeur permet de gagner du temps et d’augmenter la productivité.
 
 
 
@@ -1082,7 +1082,7 @@ Vous pouvez également modifier les valeurs à partir de la liste déroulante de
 
 Vous pouvez également afficher et appliquer le schéma d&#39;objet à partir du panneau Conditions.
 
-Pour afficher le schéma d&#39;objet à partir du panneau Conditions, votre administrateur système doit sélectionner l&#39;option **Afficher le schéma d&#39;objet dans le panneau Conditions** sous l&#39;onglet Général dans **Paramètres Workspace** (apparaissant comme **Paramètres** pour la configuration On-Premise **antérieure à la version 5.2**). Pour plus de détails, afficher la barre d&#39;onglets [](./web-editor-tab-bar.md).
+Pour afficher le schéma d&#39;objet à partir du panneau Conditions, votre administrateur système doit sélectionner l&#39;option **Afficher le schéma d&#39;objet dans le panneau Conditions** sous l&#39;onglet Général dans **Paramètres Workspace** (apparaissant comme **Paramètres** pour la configuration On-Premise **antérieure à la version 5.2**). Pour plus de détails, afficher la barre d&#39;onglets [&#128279;](./web-editor-tab-bar.md).
 
 Le panneau Conditions affiche la structure verticale plate des définitions d&#39;objet dans le schéma d&#39;objet.
 
@@ -1414,4 +1414,4 @@ Pour afficher les commentaires de révision dans les tâches de révision active
 
 </details>
 
-**Rubrique parente :**[ Présentation de l&#39;éditeur](web-editor.md)
+**Rubrique parente :**&#x200B;[&#x200B; Présentation de l&#39;éditeur](web-editor.md)
