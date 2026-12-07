@@ -64,7 +64,7 @@ Le panneau de gauche vous donne accès aux fonctionnalités suivantes :
 - [Contenu réutilisable](#reusable-content)
 - [Esquisse](#outline)
 
-Certaines des fonctionnalités du panneau de gauche sont disponibles dans la section **Plus**. Sélectionnez l’icône Plus ![](images/Smock_MoreSmallList_18_N.svg) pour accéder aux fonctionnalités ci-dessous :
+Certaines des fonctionnalités du panneau de gauche sont disponibles dans la section **Plus**. Select l&#39;icône Plus ![](images/Smock_MoreSmallList_18_N.svg) pour accéder aux fonctionnalités ci-dessous :
 
 - [Glossaire](#glossary)
 - [Conditions](#conditions)
@@ -79,9 +79,9 @@ Certaines des fonctionnalités du panneau de gauche sont disponibles dans la sec
 - [Révision](#review)
 
 
-Une option supplémentaire intitulée **&#x200B;**&#x200B;s’affiche également dans le panneau de gauche si Adobe Workfront est configuré.
+Une option supplémentaire intitulée **Workfront** s’affiche également dans le panneau de gauche si Adobe Workfront est configuré.
 
-Pour plus d’informations, consultez Intégration de [&#128279;](./workfront-integration.md).
+Pour plus d’informations, consultez [Intégration de Workfront](./workfront-integration.md).
 
 >[!NOTE]
 >
@@ -93,21 +93,21 @@ L’explication détaillée des fonctionnalités du panneau de gauche est la sui
 
 >[!NOTE]
 >
-> À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d’informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
+> À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d&#39;informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
 
-Si vous travaillez sur un ensemble de fichiers ou de dossiers, vous pouvez les ajouter à votre liste préférée pour y accéder rapidement. **Collections** affiche la liste des documents que vous avez ajoutés et d’autres listes de documents accessibles au public provenant des autres utilisateurs.
+Si vous travaillez sur un ensemble de fichiers ou de dossiers, vous pouvez les ajouter à votre liste préférée pour y accéder rapidement. Les **collections** affichent la liste des documents que vous avez ajoutés et d&#39;autres listes accessibles au public de documents provenant des autres utilisateurs.
 
 Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un fichier pour afficher le titre du fichier et son chemin d’accès sous forme d’info-bulle.
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Sélectionnez l’option **Nom de fichier** sous **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Select de l’option **Nom du fichier** sous **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
 <details>
     <summary> Créer une collection </summary>
 
 
-Pour créer une nouvelle collection, sélectionnez l’icône + en regard du panneau Collections pour afficher la boîte de dialogue **Nouvelle collection** :
+Pour créer une nouvelle collection, Select l’icône + en regard du panneau Collections pour afficher la boîte de dialogue **Nouvelle collection** :
 
 ![](images/favorite-new-collection.PNG){width="300"}
 
@@ -115,7 +115,7 @@ Saisissez un titre et une description pour la collection que vous souhaitez cré
 
 >[!NOTE]
 >
-> Vous pouvez également créer une collection à partir de la page d’accueil de Experience Manager Guides. Ouvrez la page d’accueil, accédez au widget **Collections** dans la [section Aperçu](./intro-home-page.md#overview), puis sélectionnez **Nouvelle collection**.
+> Vous pouvez également créer une collection à partir de la page d’accueil de Experience Manager Guides. Ouvrez la page d’accueil, accédez au widget **Collections** dans la section [Aperçu](./intro-home-page.md#overview), puis sélectionnez **Nouvelle collection**.
 
 </details>
 
@@ -125,7 +125,7 @@ Saisissez un titre et une description pour la collection que vous souhaitez cré
 
 Pour ajouter un fichier aux collections, utilisez l’une des méthodes suivantes :
 
-- Accédez au fichier ou au dossier requis dans la vue Référentiel, sélectionnez l’icône *Options* pour ouvrir le menu contextuel, puis choisissez **Ajouter à** > **Collections**. Dans la boîte de dialogue **Ajouter aux collections**, vous pouvez choisir d’ajouter le fichier/dossier à un favori existant ou d’en créer un nouveau.
+- Accédez au fichier ou dossier requis dans la vue Référentiel, sélectionnez l’icône *Options* pour ouvrir le menu contextuel, puis choisissez **Ajouter à** > **Collections**. Dans la boîte de dialogue **Ajouter aux collections**, vous pouvez choisir d’ajouter le fichier/dossier à un favori existant ou d’en créer un nouveau.
 
   ![](images/favorite-add-file-folder.png){width="300"}
 
@@ -136,40 +136,40 @@ Pour ajouter un fichier aux collections, utilisez l’une des méthodes suivante
 
 >[!NOTE]
 >
-> - Pour supprimer un élément de la liste des favoris, sélectionnez l’icône Options située en regard de l’élément dans une collection Favoris et choisissez **Supprimer des collections**.
-> - Pour prévisualiser le fichier sans l’ouvrir, sélectionnez un fichier, puis sélectionnez **Aperçu** dans le menu Options.
+> - Pour supprimer un élément de la liste des favoris, sélectionnez l&#39;icône Options en regard de l&#39;élément dans une collection Favoris et choisissez **Supprimer des collections**.
+> - Pour prévisualiser le fichier sans l&#39;ouvrir, sélectionnez un fichier, puis sélectionnez **Aperçu** dans le menu Options.
 
 </details>
 
-**Menu Options d’une collection**
+**Menu Options d&#39;une collection**
 
 Vous pouvez également effectuer de nombreuses actions à l’aide du menu Options disponible pour une collection :
 
 ![](images/favorites-options.png){width="650"}
 
 - **Renommer** : renommez la collection sélectionnée.
-- **Supprimer** : permet de supprimer la collection sélectionnée.
-- **Actualiser** : obtenez une nouvelle liste de fichiers et de dossiers du référentiel.
+- **Supprimer** : supprimez la collection sélectionnée.
+- **Actualiser** : obtenez une nouvelle liste de fichiers et de dossiers à partir du référentiel.
 - **Afficher dans l’interface utilisateur d’Assets** : afficher le contenu du fichier ou du dossier dans l’interface utilisateur d’Assets.
 
 >[!NOTE]
 >
-> Vous pouvez actualiser la liste à l’aide de l’icône **Actualiser** située en haut. En outre, l’actualisation de la liste recharge les collections et, par conséquent, toutes les collections développées dans le panneau sont réduites.
+> Vous pouvez actualiser la liste à l’aide de l’icône **Actualiser** en haut. En outre, l’actualisation de la liste recharge les collections et, par conséquent, toutes les collections développées dans le panneau sont réduites.
 
 
 ## Référentiel
 
 >[!NOTE]
 >
-> À compter de la version 2025.11.0 pour Cloud Service et de la version 5.2.0 pour On-Premise, **Référentiel** est remplacé par **Explorateur**. Pour les versions On-Premise antérieures à la version 5.2, vous continuerez à afficher et à utiliser le référentiel via l’interface de l’éditeur.
+> À compter de la version 2025.11.0 pour Cloud Service et de la version 5.2.0 pour On-Premise, **le référentiel** est remplacé par **l’explorateur**. Pour les versions On-Premise antérieures à la version 5.2, vous continuerez à afficher et à utiliser le référentiel via l’interface de l’éditeur.
 
 Lorsque vous sélectionnez l’icône Référentiel , vous obtenez une liste de fichiers et de dossiers disponibles dans la gestion des ressources numériques (DAM). Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un fichier pour afficher le titre et le nom du fichier sous forme d’info-bulle.
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Sélectionnez l’option **Nom de fichier** sous la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Select de l’option **Nom du fichier** sous la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
-75 fichiers sont chargés à la fois. Chaque fois que vous sélectionnez **Charger plus**... 75 fichiers sont chargés et le bouton cesse d’être affiché lorsque tous les fichiers ont été répertoriés. Ce chargement par lots est efficace et vous pouvez accéder aux fichiers plus rapidement qu’avec le chargement de tous les fichiers existants dans un dossier.
+75 fichiers sont chargés à la fois. Chaque fois que vous sélectionnez **Charger**... 75 fichiers sont chargés et le bouton cesse d’être affiché lorsque tous les fichiers ont été répertoriés. Ce chargement par lots est efficace et vous pouvez accéder aux fichiers plus rapidement qu’avec le chargement de tous les fichiers existants dans un dossier.
 
 Vous pouvez facilement accéder au fichier requis dans la gestion des ressources numériques et l’ouvrir dans l’éditeur. Si vous disposez de l’accès requis pour modifier le fichier, vous pouvez le faire.
 
@@ -177,7 +177,7 @@ Vous pouvez également sélectionner et lire un fichier audio ou vidéo dans l�
 la vue de la vidéo. Dans le menu contextuel, vous avez également les options de téléchargement et de modification de la lecture
 vitesse ou afficher l&#39;image en image.
 
-Sélectionnez une carte et appuyez sur Entrée ou double-cliquez pour l’ouvrir dans la **vue Carte**. Pour plus d’informations, consultez la description de la fonction **Vue Carte** dans le panneau de gauche. Sélectionnez une rubrique et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la zone [Modification du contenu](./web-editor-content-editing-area.md). La possibilité de naviguer et d’ouvrir un fichier directement depuis l’éditeur permet de gagner du temps et d’augmenter la productivité.
+Select une carte et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la **Vue Carte**. Pour plus d’informations, consultez la description de la fonctionnalité **Vue Carte** dans le panneau de gauche. Select une rubrique et appuyez sur Entrée ou double-cliquez pour l&#39;ouvrir dans la zone d&#39;édition de contenu [1. &#x200B;](./web-editor-content-editing-area.md)La possibilité de naviguer et d’ouvrir un fichier directement depuis l’éditeur permet de gagner du temps et d’augmenter la productivité.
 
 
 
@@ -188,9 +188,9 @@ L’éditeur fournit des filtres améliorés pour la recherche de texte. Vous po
 
 ![Recherche de fichiers dans la vue du référentiel](images/repository-filter-search.png){width="300"}
 
-*Appliquez des filtres pour rechercher les fichiers contenant le`personal spaceship.`* de texte
+*Appliquez des filtres pour rechercher les fichiers contenant le texte`personal spaceship.`*
 
-Sélectionnez l’icône **Filtrer la recherche** \(![Icône Filtrer la recherche](images/filter-search-icon.svg)\) pour ouvrir le pop-up Filtre .
+Select l’icône **Filtrer la recherche** \(![Icône Filtrer la recherche](images/filter-search-icon.svg)\) pour ouvrir le pop-up Filtrer .
 
 >[!NOTE]
 >
@@ -199,7 +199,7 @@ Sélectionnez l’icône **Filtrer la recherche** \(![Icône Filtrer la recherch
 
 Vous disposez des options suivantes pour filtrer les fichiers et affiner votre recherche dans le référentiel Adobe Experience Manager :
 
-- **Fichiers DITA** : vous pouvez rechercher toutes les **rubriques DITA** et **cartes DITA** présentes sur le chemin d&#39;accès sélectionné. Ils sont sélectionnés par défaut.
+- **Fichiers DITA** : vous pouvez rechercher l&#39;ensemble des **rubriques DITA** et des **cartes DITA** présentes sur le chemin d&#39;accès sélectionné. Ils sont sélectionnés par défaut.
 - **Fichiers non-DITA** : vous pouvez rechercher **Fichiers Ditaval**, **Fichiers image**, **Multimédia**, **Documents** et **JSON** dans le chemin d’accès sélectionné.
 
   ![Filtre de recherche rapide](images/repository-filter-search-quick.png) {width="300"}
@@ -212,24 +212,24 @@ Vous disposez des options suivantes pour filtrer les fichiers et affiner votre r
 
 **Filtrage avancé**
 
-Sélectionnez l’icône **Filtrage avancé** ![icône de filtre avancé](images/advanced-filter-gear-icon.svg) pour afficher la boîte de dialogue **Filtre avancé**.
+Select l’icône **Filtrage avancé** ![icône de filtre avancé](images/advanced-filter-gear-icon.svg)pour afficher la boîte de dialogue **Filtre avancé**.
 
 Vous pouvez afficher les options suivantes sous les onglets **Général** et **Avancé**.
 
-![&#x200B; boîte de dialogue filtre avancé &#x200B;](images/repository-filter-search-advanced.png) {width="650"}
+Boîte de dialogue ![filtre avancé](images/repository-filter-search-advanced.png) {width="650"}
 
 
 **Général**
 
 - **Résultats de la recherche avec** : recherchez du texte dans les fichiers présents sur le chemin d’accès sélectionné du référentiel Adobe Experience Manager. La recherche porte sur le titre, le nom de fichier et le contenu des fichiers.
 
-Cette opération est synchronisée avec la zone de recherche de la fenêtre du référentiel. Par exemple, si vous saisissez `general purpose` dans la zone de recherche du panneau Référentiel, elle apparaît également dans la boîte de dialogue **Filtre avancé** et vice versa.
+Cette opération est synchronisée avec la zone de recherche de la fenêtre du référentiel. Par exemple, si vous saisissez `general purpose` dans la zone de recherche du panneau Référentiel, il apparaît également dans la boîte de dialogue **Filtre avancé** et vice versa.
 
-- **Rechercher dans** : sélectionnez le chemin d’accès où vous souhaitez rechercher les fichiers présents dans le référentiel Adobe Experience Manager.
-- **Fichiers DITA** : vous pouvez rechercher toutes les **rubriques DITA** et **cartes DITA** présentes sur le chemin d&#39;accès sélectionné. Ils sont sélectionnés par défaut.
+- **Rechercher dans** : Select le chemin d’accès où vous souhaitez rechercher les fichiers présents dans le référentiel Adobe Experience Manager.
+- **Fichiers DITA** : vous pouvez rechercher l&#39;ensemble des **rubriques DITA** et des **cartes DITA** présentes sur le chemin d&#39;accès sélectionné. Ils sont sélectionnés par défaut.
 - **Fichiers non-DITA** : vous pouvez rechercher **Fichiers Ditaval**, **Fichiers image**, **Multimédia**, **Documents** et **JSON** dans le chemin d’accès sélectionné.
 - **Verrouillé par** : affiche une liste d’utilisateurs. La liste est paginée et se charge de manière asynchrone, affichant un ensemble limité d’utilisateurs à la fois et en récupérant d’autres au fur et à mesure que vous faites défiler ou naviguez. Cela améliore la vitesse de chargement et les performances globales, en particulier lorsque vous travaillez avec un grand nombre d’utilisateurs.
-- **Modifié après** / **Modifié avant** : filtrez le contenu en fonction de la date de modification. Sélectionnez une période dans le calendrier ou choisissez l’une des options de période suivantes :
+- **Modifié après** / **Modifié avant** : filtrez le contenu en fonction de la date de modification. Select une période dans le calendrier ou choisissez l’une des options de période suivantes :
   - Au cours des deux dernières heures
   - La semaine dernière
   - Le mois dernier
@@ -239,13 +239,13 @@ Cette opération est synchronisée avec la zone de recherche de la fenêtre du r
 **Avancé**
 
 - **Éléments DITA** : vous pouvez également rechercher des valeurs spécifiques dans les attributs des éléments DITA spécifiés.
-  - Sélectionnez **Ajouter un élément** pour ajouter les éléments, les attributs et les valeurs.
+  - Select **Ajoutez un élément** pour ajouter les éléments, les attributs et les valeurs.
   - Appliquez les filtres que vous avez sélectionnés.
 
-- Sélectionnez **Effacer tout** pour effacer tous les filtres appliqués.
+- Select **Effacer tout** pour effacer tous les filtres appliqués.
 
 
-- Sélectionnez l’icône **Fermer le filtre** ![icône de fermeture](images/close-icon.svg) pour fermer le filtre et revenir à l’arborescence du référentiel.
+- Select l’icône **Fermer le filtre** ![Fermer](images/close-icon.svg) pour fermer le filtre et revenir à l’arborescence du référentiel.
 
   >[!NOTE]
   >
@@ -257,21 +257,21 @@ Cette opération est synchronisée avec la zone de recherche de la fenêtre du r
 
 Outre l’ouverture de fichiers à partir du panneau de gauche, vous pouvez également effectuer de nombreuses actions à l’aide du menu Options disponible dans la vue Référentiel. Différentes options s’affichent, selon que vous choisissez un dossier, un fichier de rubrique ou un fichier multimédia.
 
-**Options d’un dossier**
+**Options pour un dossier**
 
 Vous pouvez effectuer les actions suivantes à l’aide du menu Options disponible pour un *dossier* dans la vue Référentiel :
 
 ![](images/options-menu-folder_cs.PNG){width="550"}
 
 
-- **Nouveau** : créez une rubrique DITA, un plan DITA ou un dossier.
+- **Nouveau** : créez une rubrique, un plan ou un dossier DITA.
 
 <details>
     <summary> Procédure de création d’une rubrique </summary>
 
 Procédure à suivre pour créer une rubrique :
 
-1. Sélectionnez **Nouveau** > **Sujet**.
+1. Select **Nouveau** > **Sujet**.
 1. La boîte de dialogue **Nouvelle rubrique** s&#39;affiche.
 
    ![](images/create-topic-dialog.png){width="300"}
@@ -292,17 +292,17 @@ Procédure à suivre pour créer une rubrique :
 
 Procédure à suivre pour créer un plan DITA :
 
-1. Sélectionnez **Nouveau** > **Plan DITA**.
-2. La boîte de dialogue **Nouvelle carte** s’affiche.
+1. Select **Nouveau** > **Plan DITA**.
+2. La boîte de dialogue **Nouveau mappage** s&#39;affiche.
 
    ![](images/create-map-dialog.png){width="300"}
 
 3. Dans la boîte de dialogue **Nouveau mappage**, fournissez les détails suivants :
    - Titre de la carte.
-   - *\(Facultatif\)* Nom de fichier du mappage. Le nom du fichier est suggéré automatiquement en fonction du titre du mappage. Si votre administrateur a activé les noms de fichiers automatiques en fonction du paramètre UUID, vous ne verrez pas le champ Nom .
+   - *\(Facultatif\)* Nom de fichier pour le mappage. Le nom du fichier est suggéré automatiquement en fonction du titre du mappage. Si votre administrateur a activé les noms de fichiers automatiques en fonction du paramètre UUID, vous ne verrez pas le champ Nom .
    - Un modèle sur lequel la carte sera basée. Par exemple, pour une configuration prête à l&#39;emploi, vous pouvez choisir parmi les modèles Bookmap ou DITA map.
    - Chemin où enregistrer le fichier de mappage. Par défaut, le chemin du dossier actuellement sélectionné dans le référentiel s’affiche dans le champ Chemin .
-4. Sélectionnez **Créer**. La carte est créée et ajoutée dans le dossier spécifié dans le champ Chemin d’accès . En outre, la carte est ouverte en mode Carte. Vous pouvez ouvrir le fichier de mappage dans l’éditeur de mappages et y ajouter une rubrique. Pour plus d’informations sur l’ajout de rubriques à un fichier de mappage, voir [Créer un mappage](map-editor-create-map.md#). Vous pouvez également sélectionner **Ouvrir dans la console de mappage** pour ouvrir la carte dans la console de mappage.
+4. Sélectionnez **Créer**. La carte est créée et ajoutée dans le dossier spécifié dans le champ Chemin d’accès . En outre, la carte est ouverte en mode Carte. Vous pouvez ouvrir le fichier de mappage dans l’éditeur de mappages et y ajouter une rubrique. Pour plus d&#39;informations sur l&#39;ajout de rubriques à un fichier map, consultez [Créer un map](map-editor-create-map.md#). Vous pouvez également sélectionner **Ouvrir dans la console Carte** pour ouvrir la carte dans la console Carte.
 </details>
 
 <details>
@@ -310,8 +310,8 @@ Procédure à suivre pour créer un plan DITA :
 
 Procédure à suivre pour créer un dossier :
 
-1. Sélectionnez **Nouveau** > **Dossier**.
-2. La boîte de dialogue **Nouveau dossier** s’affiche.
+1. Select **Nouveau** > **Dossier**.
+2. La boîte de dialogue **Nouveau dossier** s&#39;affiche.
 
    ![](images/new-folder-dialog_cs.png){width="300"}
 
@@ -326,7 +326,7 @@ Procédure à suivre pour créer un dossier :
 
   ![](images/upload-assets.png){width="300"}
 
-  Vous pouvez sélectionner le dossier dans lequel vous souhaitez charger le fichier. Un aperçu de l’image s’affiche également. Si vous souhaitez renommer le fichier, vous pouvez le faire dans la zone de texte Nom du fichier. Sélectionnez **Charger** pour terminer le processus de chargement du fichier. Si vous avez fait glisser et déposé un fichier image sur une rubrique, le fichier image est alors ajouté à l’article et il est également téléchargé.
+  Vous pouvez sélectionner le dossier dans lequel vous souhaitez charger le fichier. Un aperçu de l’image s’affiche également. Si vous souhaitez renommer le fichier, vous pouvez le faire dans la zone de texte Nom du fichier. Select **Charger** pour terminer le processus de chargement du fichier. Si vous avez fait glisser et déposé un fichier image sur une rubrique, le fichier image est alors ajouté à l’article et il est également téléchargé.
 
   Si votre administrateur a activé l’option UUIDs dans *XMLEditorConfig*, l’UUID de l’image chargée s’affiche dans la propriété **Source**.
 
@@ -354,7 +354,7 @@ Procédure à suivre pour créer un dossier :
 
   </details>
 
-- **Actualiser** : obtenez une nouvelle liste de fichiers et de dossiers du référentiel.
+- **Actualiser** : obtenez une nouvelle liste de fichiers et de dossiers à partir du référentiel.
 - **Réduire** : réduisez le dossier sélectionné dans le référentiel.
 
   >[!NOTE]
@@ -374,7 +374,7 @@ Procédure à suivre pour créer un dossier :
 - **Retraiter les ressources** : déclenche le traitement de toutes les ressources du dossier.
 - **Afficher dans l’interface utilisateur d’Assets** : afficher le contenu du dossier dans l’interface utilisateur d’Assets.
 
-**Options d’un fichier**
+**Options pour un fichier**
 
 Accédez aux différentes options du menu Options selon que vous sélectionnez un fichier multimédia ou un fichier DITA. Voici quelques options courantes disponibles pour les fichiers multimédia et DITA :
 
@@ -395,25 +395,25 @@ Accédez aux différentes options du menu Options selon que vous sélectionnez u
 - Propriétés
 
 
-![menu options d’un fichier dans la vue du référentiel](images/options-menu-repo-view-file-level.png){width="550"}
+Menu ![options d’un fichier dans la vue du référentiel](images/options-menu-repo-view-file-level.png){width="550"}
 
 Les différentes options du menu Options sont expliquées ci-dessous :
 
-- **Modifier** : ouvrez le fichier pour le modifier. Dans le cas d’un fichier .ditamap/.bookmap, il est ouvert pour modification dans l’[Éditeur de carte](map-editor-advanced-map-editor.md#).
+- **Modifier** : ouvrez le fichier pour le modifier. Dans le cas d’un fichier .ditamap/.bookmap, il est ouvert dans l’[Éditeur de mappages](map-editor-advanced-map-editor.md#) pour modification.
 
-- **Modifier dans Oxygen** : sélectionnez cette option pour modifier le fichier sélectionné dans le plug-in Oxygen Connector. Le fichier est ouvert pour modification.
+- **Modifier dans Oxygen** : Select cette option pour modifier le fichier sélectionné dans le plug-in du connecteur Oxygen. Le fichier est ouvert pour modification.
 
   >[!NOTE]
   >
-  >Contactez votre équipe du succès client pour que cette fonctionnalité soit activée dans l’environnement. Cette fonctionnalité n’est pas activée dans le cadre de la prise en charge prête à l’emploi. Pour plus d&#39;informations, consultez la section [Configurer l&#39;option à modifier dans Oxygen](../cs-install-guide/conf-edit-in-oxygen.md) du Guide d&#39;installation et de configuration.
+  >Contactez votre équipe du succès client pour que cette fonctionnalité soit activée dans l’environnement. Cette fonctionnalité n’est pas activée dans le cadre de la prise en charge prête à l’emploi. Pour plus de détails, consultez la section [Configurer l&#39;option à modifier dans Oxygen](../cs-install-guide/conf-edit-in-oxygen.md) du Guide d&#39;installation et de configuration.
 
 - **Ouvrir dans le tableau de bord des cartes** : si le fichier sélectionné est un plan DITA, cette option ouvre le tableau de bord des cartes.
 
 - **Ouvrir dans la console de mappage** : si le fichier sélectionné est un mappage DITA, cette option ouvre la console de mappage.
 
-- **Verrouiller** : verrouillez le fichier sélectionné pour le modifier. Si le fichier est verrouillé, le fait de placer le pointeur de la souris sur l’icône de verrouillage indique **Verrouillé par vous** si vous l’avez verrouillé, ou **Verrouillé par [nom d’utilisateur]** si un autre utilisateur l’a verrouillé.
+- **Verrouiller** : verrouillez le fichier sélectionné pour modification. Si le fichier est verrouillé, le fait de pointer de la souris sur l’icône de verrouillage indique **Verrouillé par vous** si vous l’avez verrouillé, ou **Verrouillé par [nom d’utilisateur]** si un autre utilisateur l’a verrouillé.
 
-- **Aperçu** : obtenez un aperçu rapide du fichier (.dita, .xml, audio, vidéo ou image) sans l’ouvrir. Vous pouvez redimensionner le volet d’aperçu. Si le contenu contient des `<xref>` ou des `<conref>`, vous pouvez les sélectionner pour les ouvrir dans un nouvel onglet. Le titre du fichier s’affiche dans la fenêtre. Si aucun titre n’est présent, le nom du fichier s’affiche. Pour fermer le panneau **Aperçu**, vous pouvez sélectionner l’icône de fermeture ou sélectionner un emplacement en dehors du panneau.
+- **Aperçu** : obtenez un aperçu rapide du fichier (.dita, .xml, audio, vidéo ou image) sans l’ouvrir. Vous pouvez redimensionner le volet d’aperçu. Si le contenu contient un élément `<xref>` ou `<conref>`, vous pouvez le sélectionner pour l’ouvrir dans un nouvel onglet. Le titre du fichier s’affiche dans la fenêtre. Si aucun titre n’est présent, le nom du fichier s’affiche. Pour fermer le panneau **Aperçu**, vous pouvez sélectionner l&#39;icône Fermer ou sélectionner n&#39;importe où en dehors du panneau.
 
   ![](images/quick-preview_cs.png){  }
 
@@ -421,7 +421,7 @@ Les différentes options du menu Options sont expliquées ci-dessous :
 - **Dupliquer** : utilisez cette option pour créer un doublon ou une copie du fichier sélectionné. Vous avez également la possibilité de renommer le fichier en double dans l’invite de ressources en double. Par défaut, le fichier est créé avec un suffixe \(comme nom_fichier\_1.extension\). Le titre du fichier reste identique au fichier source et le nouveau fichier commence par la version 1.0. Toutes les références, balises et métadonnées sont copiées alors que les lignes de base ne sont pas copiées dans le fichier en double.
 
 - **Déplacer vers** : utilisez cette option pour déplacer le fichier sélectionné vers un autre dossier.
-  - Vous pouvez saisir le nom du dossier de destination ou choisir **Sélectionner le chemin** pour sélectionner le dossier de destination.
+  - Vous pouvez saisir le nom du dossier de destination ou choisir **Chemin Select** pour sélectionner le dossier de destination.
   - Vous pouvez déplacer un fichier de n’importe quel type vers n’importe quelle destination dans le dossier Contenu.
   - Deux fichiers ne peuvent pas porter le même nom. Vous ne pouvez donc pas déplacer un fichier vers un dossier où un fichier portant le même nom existe déjà.
 
@@ -443,7 +443,7 @@ Les différentes options du menu Options sont expliquées ci-dessous :
 
   >[!NOTE]
   >
-  > Si votre administrateur vous a donné les autorisations sur un dossier uniquement, les options **Renommer** ou **Déplacer vers** s’affichent.
+  > Si votre administrateur vous a donné les autorisations sur un dossier, seules les options **Renommer** ou **Déplacer vers** s’affichent.
 
   <details>
     <summary> Services cloud </summary>
@@ -464,16 +464,16 @@ Les différentes options du menu Options sont expliquées ci-dessous :
 
     >[!NOTE]
     >
-    > Si votre administrateur a empêché la suppression des fichiers verrouillés, le message d’erreur s’affiche. Pour plus d’informations, consultez la section *Empêcher la suppression des fichiers extraits* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+    > Si votre administrateur a empêché la suppression des fichiers verrouillés, le message d’erreur s’affiche. Pour plus d’informations, consultez la section *Empêcher la suppression des fichiers extraits* dans l’installation et la configuration d’Adobe Experience Manager Guides as a Cloud Service.
 
   - Si le fichier est ajouté à une collection, la boîte de dialogue **Forcer la suppression** s’affiche et vous pouvez forcer sa suppression.
-  - Si le fichier est référencé à partir d’un autre fichier **la boîte de dialogue** Forcer la suppression s’affiche et vous pouvez forcer la suppression du fichier :
+  - Si le fichier est référencé à partir d’un autre fichier, la boîte de dialogue **Forcer la suppression** s’affiche avec le message de confirmation et vous pouvez forcer la suppression du fichier :
 
     ![](images/options-menu-force-delete.png){width="300"}
 
     >[!NOTE]
     >
-    > Si votre administrateur a autorisé la suppression du fichier, l’option **Forcer la suppression** est activée. Dans le cas contraire, la fonction **Forcer la suppression** est désactivée et un message s’affiche indiquant que vous n’êtes pas autorisé à supprimer les fichiers référencés. Pour plus d’informations, consultez la section *Empêcher la suppression des fichiers référencés* dans la section Installation et configuration d’Adobe Experience Manager Guides as a Cloud Service.
+    > Si votre administrateur a donné l&#39;autorisation de supprimer le fichier, **Forcer la suppression** est activé. Dans le cas contraire, **Forcer la suppression** est désactivé et un message s&#39;affiche indiquant que vous n&#39;êtes pas autorisé à supprimer les fichiers référencés. Pour plus d’informations, consultez la section *Empêcher la suppression des fichiers référencés* dans l’installation et la configuration d’Adobe Experience Manager Guides as a Cloud Service.
 
   - Si vous supprimez une rubrique référencée et que vous avez ouvert le fichier contenant les références pour le modifier, le lien rompu pour le fichier référencé s’affiche.
 
@@ -481,7 +481,7 @@ Les différentes options du menu Options sont expliquées ci-dessous :
   >
   > Vous pouvez également supprimer le fichier sélectionné de la même manière à l’aide de la touche Supprimer du clavier.
 
-- **Générer** : utilisez cette option pour publier une carte ou des rubriques d’une carte sur une page Sites, un fragment de contenu ou un fragment d’expérience.
+- **Générer** : utilisez cette option pour publier une carte ou des rubriques dans une carte vers une page Sites, un fragment de contenu ou un fragment d’expérience.
 
 - **Ajouter à** : vous pouvez choisir parmi les options suivantes :
   - **Collections** : ajoute le fichier sélectionné aux collections. Vous pouvez choisir de l’ajouter à une collection existante ou nouvelle.
@@ -490,28 +490,28 @@ Les différentes options du menu Options sont expliquées ci-dessous :
 
 - **Copier** : vous pouvez choisir parmi les options suivantes :
 
-  - **Copier l’UUID** : copiez l’UUID du fichier sélectionné dans le presse-papiers.
+  - **Copier l&#39;UUID** : copiez l&#39;UUID du fichier sélectionné dans le presse-papiers.
 
-  - **Copier le chemin d’accès** : copiez le chemin d’accès complet du fichier sélectionné dans le Presse-papiers.
+  - **Copier le chemin** : copiez le chemin d’accès complet du fichier sélectionné dans le presse-papiers.
 
 - **Retraiter la ressource** : déclenche le traitement de la ressource sélectionnée.
 
 - **Afficher dans l’interface utilisateur d’Assets** : utilisez cette option pour afficher un aperçu d’un fichier .dita/.xml dans l’interface utilisateur d’Assets. Dans le cas d’un fichier .ditamap/.bookmap, tous les fichiers de rubrique de la carte sont affichés dans une seule vue page par page unifiée.
 
-- **Propriétés** : utilisez cette option pour ouvrir la page des propriétés du fichier sélectionné.
+- **Propriétés** : utilisez cette option pour ouvrir la page de propriétés du fichier sélectionné.
 
-  Tout ajout, suppression ou modification des propriétés de métadonnées sur cette page (par défaut ou personnalisée) déclenche l’indicateur [copie de travail](./web-editor-edit-topics.md#working-copy-indicator) dans la version du document.
+  Tout ajout, suppression ou modification des propriétés de métadonnées sur cette page (par défaut ou personnalisée) déclenche l&#39;indicateur [copie de travail](./web-editor-edit-topics.md#working-copy-indicator) sur la version du document.
 
   Vous pouvez également accéder à la page Propriétés à partir de l’interface utilisateur d’Assets en sélectionnant un fichier, puis en sélectionnant Icône Propriétés dans la barre d’outils.
 
-- **Télécharger sous forme de PDF** : utilisez cette option pour générer la sortie PDF et la télécharger.
+- **Télécharger en tant que PDF** : utilisez l’option pour générer la sortie PDF et la télécharger.
 
 ## Explorateur
 
 >[!NOTE]
 >
->- À compter de la version 2025.11.0 pour Cloud Service et de la version 5.2.0 pour On-Premise, **Référentiel** est remplacé par **Explorateur**. Pour les versions On-Premise antérieures à la version 5.2, vous continuerez à afficher et à utiliser le référentiel via l’interface de l’éditeur.
->- À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d’informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
+>- À compter de la version 2025.11.0 pour Cloud Service et de la version 5.2.0 pour On-Premise, **le référentiel** est remplacé par **l’explorateur**. Pour les versions On-Premise antérieures à la version 5.2, vous continuerez à afficher et à utiliser le référentiel via l’interface de l’éditeur.
+>- À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d&#39;informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
 
 L’Explorateur fournit la plupart des fonctionnalités précédemment disponibles dans le référentiel, notamment :
 
@@ -520,9 +520,9 @@ L’Explorateur fournit la plupart des fonctionnalités précédemment disponibl
 
 Elle offre toutefois une expérience de recherche et de filtrage améliorée, conçue pour améliorer la convivialité et l’efficacité.
 
-Pour plus d&#39;informations sur le menu contextuel des fichiers et des dossiers, voir [menu Options](#options-menu).
+Pour plus d&#39;informations sur le menu contextuel des fichiers et des dossiers, consultez le [menu Options](#options-menu).
 
-Pour plus d’informations sur l’expérience de recherche, consultez [Panneau de recherche](./search-panel-explorer.md).
+Pour plus d’informations sur l’expérience de recherche, consultez le [panneau de recherche](./search-panel-explorer.md).
 
 ## Map
 
@@ -532,16 +532,16 @@ Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un fichie
 
 >[!NOTE]
 >
->En tant qu’administrateur, vous pouvez également choisir d’afficher le nom de fichier du mappage parent actuellement ouvert dans la vue de mappage. Sélectionnez l’option **Nom de fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+>En tant qu’administrateur, vous pouvez également choisir d’afficher le nom de fichier du mappage parent actuellement ouvert dans la vue de mappage. Select de l’option **Nom du fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
 
 Lorsque vous ouvrez une carte dans la vue Carte, le titre de la carte en cours est affiché au centre de la barre d&#39;onglets. Si le titre est trop long, des points de suspension s’affichent et vous pouvez également survoler le titre pour en afficher le titre complet dans l’info-bulle.
 
-Lorsque vous définissez des attributs de clé pour les références de rubrique ou de mappage, vous pouvez afficher le titre, l’icône correspondante et la clé dans le panneau de gauche. La clé s’affiche sous la forme `keys=<key-name>`.
+Lorsque vous définissez des attributs de clé pour les références de rubrique ou de mappage, vous pouvez afficher le titre, l’icône correspondante et la clé dans le panneau de gauche. La clé s&#39;affiche sous la forme `keys=<key-name>`.
 
 ![clés en vue carte](images/view-key-title-map-view.png){width="300"}
 
-Si vous disposez de droits de modification sur les fichiers de carte, vous pourrez également modifier les fichiers. Pour plus d&#39;informations sur l&#39;ouverture et la modification d&#39;une rubrique via un plan DITA, consultez la section [Modifier des rubriques via un plan DITA](map-editor-advanced-map-editor.md#id17ACJ0F0FHS).
+Si vous disposez de droits de modification sur les fichiers de carte, vous pourrez également modifier les fichiers. Pour plus d&#39;informations sur l&#39;ouverture et la modification d&#39;une rubrique via un plan DITA, consultez [Modifier des rubriques via un plan DITA](map-editor-advanced-map-editor.md#id17ACJ0F0FHS).
 
 Les options suivantes sont disponibles pour un fichier de mappage dans la vue Carte :
 
@@ -555,23 +555,23 @@ Vous pouvez effectuer les actions suivantes à l’aide du menu Options du fichi
 
 - **Modifier** : ouvrez le fichier de mappage pour le modifier dans l’éditeur de mappages.
 
-- **Tout sélectionner** : sélectionnez tous les fichiers de la carte.
+- **Select all** : Select tous les fichiers du mappage.
 
 - **Effacer la sélection** : désélectionnez les fichiers sélectionnés dans le mappage.
 
-- **Verrouiller** : Verrouillez les fichiers sélectionnés dans la carte.
+- **Verrouiller** : verrouillez les fichiers sélectionnés dans la carte.
 
 - **Déverrouiller** : déverrouille le fichier de mappage et le rend disponible pour modification. Cela ne rétablit pas les modifications apportées à la version antérieure.
 
-- **Enregistrer en tant que nouvelle version et déverrouiller** : créez une version plus récente et relâchez le verrouillage sur les fichiers sélectionnés dans la carte.
+- **Enregistrez en tant que nouvelle version et déverrouillez** : créez une version plus récente et relâchez le verrouillage sur les fichiers sélectionnés dans le mappage.
 
 - **Aperçu** : ouvrez un aperçu du fichier de mappage. Dans cette vue, tous les fichiers de rubrique de la carte sont affichés dans une seule vue page par page unifiée.
 
 - **Copier** : vous pouvez choisir parmi les options suivantes :
-  - **Copier l’UUID** : copiez l’UUID du fichier de mappage dans le Presse-papiers.
+  - **Copier l&#39;UUID** : copiez l&#39;UUID du fichier de mappage dans le presse-papiers.
   - **Copier le chemin** : copiez le chemin d’accès complet du fichier de mappage dans le Presse-papiers.
 
-- **Localiser dans l’explorateur** : affiche l’emplacement du fichier de mappage dans l’explorateur\(ou la gestion des ressources numériques\).
+- **Localiser dans l’explorateur** : affiche l’emplacement du fichier de mappage dans l’explorateur\(ou DAM\).
 
 - **Ajouter à** : vous pouvez choisir parmi les options suivantes :
   - **Collections** : ajoute le fichier de mappage aux collections. Vous pouvez choisir de l’ajouter à une collection existante ou nouvelle.
@@ -583,17 +583,17 @@ Vous pouvez effectuer les actions suivantes à l’aide du menu Options du fichi
 - **Ouvrir le tableau de bord des cartes** : ouvre le tableau de bord des cartes.
 
 - **Afficher dans l’interface utilisateur d’Assets** : utilisez cette option pour afficher un aperçu du fichier de mappage dans l’interface utilisateur d’Assets. Dans cette vue, tous les fichiers de rubrique de la carte sont affichés dans une seule vue page par page unifiée.
-- **Exécuter le contrôle d’intégrité** : activez cette option pour exécuter les contrôles d’intégrité sur la carte sélectionnée. Pour plus d’informations sur cette fonctionnalité, consultez la section [Fonctionnalités supplémentaires dans l’éditeur de cartes](./map-editor-other-features.md#run-health-check-on-a-map).
+- **Exécuter le contrôle de l’intégrité** : activez cette option pour exécuter les contrôles de l’intégrité sur le mappage sélectionné. Pour plus d&#39;informations sur cette fonctionnalité, consultez [Fonctionnalités supplémentaires dans l&#39;éditeur de cartes](./map-editor-other-features.md#run-health-check-on-a-map).
   >[!NOTE]
   >
   > Cette fonctionnalité est activée par défaut. Si vous préférez ne pas utiliser cette fonctionnalité dans votre environnement, contactez votre équipe du succès client.
-- **Télécharger le mappage** : sélectionnez cette option pour ouvrir la boîte de dialogue **Télécharger le mappage**.
+- **Télécharger le mappage** : Select cette option pour ouvrir la boîte de dialogue **Télécharger le mappage**.
 
   Dans la boîte de dialogue **Télécharger la carte**, vous pouvez choisir les options suivantes :
 
-  **Utiliser niveau de référence** : sélectionnez cette option pour obtenir la liste des niveaux de référence créés pour le plan DITA. Pour télécharger le fichier de mappage et son contenu en fonction d&#39;une ligne de base spécifique, sélectionnez la ligne de base dans la liste déroulante. Pour plus d&#39;informations sur l&#39;utilisation des lignes de base, voir [Utilisation des lignes de base](./generate-output-use-baseline-for-publishing.md).
+  **Utiliser la ligne de base** : Select cette option pour obtenir la liste des lignes de base créées pour le plan DITA. Pour télécharger le fichier de mappage et son contenu en fonction d&#39;une ligne de base spécifique, sélectionnez la ligne de base dans la liste déroulante. Pour plus d&#39;informations sur l&#39;utilisation des lignes de base, consultez [Utilisation des lignes de base](./generate-output-use-baseline-for-publishing.md).
 
-  **Aplatir la hiérarchie de fichiers** : sélectionnez cette option pour enregistrer toutes les rubriques et tous les fichiers multimédias référencés dans un seul dossier.
+  **Aplatir la hiérarchie des fichiers** : Select cette option pour enregistrer toutes les rubriques et tous les fichiers multimédias référencés dans un seul dossier.
 
   Vous pouvez également télécharger le fichier de mappage sans sélectionner d’option. Dans ce cas, les dernières versions conservées des rubriques et fichiers multimédias référencés sont téléchargées.
 
@@ -601,7 +601,7 @@ Vous pouvez effectuer les actions suivantes à l’aide du menu Options du fichi
 
   Vous recevez la notification map prêt pour le téléchargement si la carte est prête à être téléchargée. En cas d’échec du téléchargement, vous recevez une notification indiquant que le téléchargement du mappage a échoué.
 
-  Vous pouvez accéder au lien de téléchargement à partir de la boîte de réception de notifications Adobe Experience Manager. Sélectionnez la notification de mappage générée dans la boîte de réception pour télécharger le mappage au format .zip.
+  Vous pouvez accéder au lien de téléchargement à partir de la boîte de réception de notifications Adobe Experience Manager. Select la notification de mappage générée dans la boîte de réception pour télécharger le mappage au format .zip.
 
   >[!NOTE]
   >
@@ -614,7 +614,7 @@ La capture d’écran suivante présente le menu Options d’un fichier en mode 
 
 Vous pouvez effectuer les actions suivantes à l’aide du menu Options :
 
-- **Modifier** : ouvrez le fichier pour le modifier. Dans le cas d’un fichier .ditamap/.bookmap, il est ouvert pour modification dans l’[Éditeur de carte](map-editor-advanced-map-editor.md#).
+- **Modifier** : ouvrez le fichier pour le modifier. Dans le cas d’un fichier .ditamap/.bookmap, il est ouvert dans l’[Éditeur de mappages](map-editor-advanced-map-editor.md#) pour modification.
 
 - **Verrouiller** : verrouille le fichier sélectionné. Si le fichier est verrouillé, cette option est remplacée par **Déverrouiller**.
 
@@ -625,23 +625,23 @@ Vous pouvez effectuer les actions suivantes à l’aide du menu Options :
   > - Si un fichier est verrouillé par un utilisateur, le fait de placer le pointeur de la souris sur l’icône de verrouillage indique l’utilisateur \(nom\) qui a verrouillé le fichier.
   > - Lorsque vous archivez un fichier, vous êtes invité à enregistrer les modifications. Si vous n’enregistrez pas vos modifications, il s’enregistre uniquement dans le fichier .
 
-- **Aperçu** : obtenez un aperçu rapide du fichier (.dita, .xml, audio, vidéo ou image) sans l’ouvrir. Vous pouvez redimensionner le volet d’aperçu. Si le contenu contient des `<xref>` ou des `<conref>`, vous pouvez les sélectionner pour les ouvrir dans un nouvel onglet.  Le titre du fichier s’affiche dans la fenêtre. Si aucun titre n’est présent, le nom du fichier s’affiche. Pour fermer le volet **Aperçu**, vous pouvez sélectionner l’icône de fermeture ou sélectionner n’importe où en dehors du volet.
+- **Aperçu** : obtenez un aperçu rapide du fichier (.dita, .xml, audio, vidéo ou image) sans l’ouvrir. Vous pouvez redimensionner le volet d’aperçu. Si le contenu contient un élément `<xref>` ou `<conref>`, vous pouvez le sélectionner pour l’ouvrir dans un nouvel onglet.  Le titre du fichier s’affiche dans la fenêtre. Si aucun titre n’est présent, le nom du fichier s’affiche. Pour fermer le volet **Aperçu**, vous pouvez sélectionner l&#39;icône Fermer ou sélectionner n&#39;importe où en dehors du volet.
 - **Copier** : vous pouvez choisir parmi les options suivantes :
-  - **Copier l’UUID** : copiez l’UUID du fichier sélectionné dans le presse-papiers.
-  - **Copier le chemin d’accès** : copiez le chemin d’accès complet du fichier sélectionné dans le Presse-papiers.
+  - **Copier l&#39;UUID** : copiez l&#39;UUID du fichier sélectionné dans le presse-papiers.
+  - **Copier le chemin** : copiez le chemin d’accès complet du fichier sélectionné dans le presse-papiers.
 
 
 - **Localiser dans l’explorateur** : affiche l’emplacement du fichier sélectionné dans l’explorateur \(ou DAM\).
-- **Développer tout** : permet de développer toutes les rubriques des fichiers de mappage.
+- **Développer tout** : développez toutes les rubriques des fichiers de mappage.
 
-- **Tout réduire** : réduisez toutes les rubriques faisant partie du fichier de mappage actuel.
+- **Réduire tout** : réduisez toutes les rubriques faisant partie du fichier de mappage actuel.
 
 - **Ajouter à** : vous pouvez choisir parmi les options suivantes :
   - **Collections** : ajoute le fichier sélectionné aux collections. Vous pouvez choisir de l’ajouter à une collection existante ou nouvelle.
 
   - **Contenu réutilisable** : ajoute le fichier sélectionné à la liste Contenu réutilisable dans le panneau de gauche.
 
-- **Propriétés** : utilisez cette option pour ouvrir la page des propriétés du fichier sélectionné. Cette page de propriétés est également accessible à partir de l’interface utilisateur d’Assets en sélectionnant un fichier et en sélectionnant l’icône Propriétés dans la barre d’outils.
+- **Propriétés** : utilisez cette option pour ouvrir la page de propriétés du fichier sélectionné. Cette page de propriétés est également accessible à partir de l’interface utilisateur d’Assets en sélectionnant un fichier et en sélectionnant l’icône Propriétés dans la barre d’outils.
 
 - **Afficher dans l’interface utilisateur d’Assets** : utilisez cette option pour afficher un aperçu d’un fichier .dita/.xml dans l’interface utilisateur d’Assets. Dans le cas d’un fichier .ditamap/.bookmap, tous les fichiers de rubrique de la carte sont affichés dans une seule vue page par page unifiée.
 
@@ -649,7 +649,7 @@ Vous pouvez effectuer les actions suivantes à l’aide du menu Options :
 
 >[!NOTE]
 >
-> Vous pouvez également ouvrir et modifier les propriétés des rubriques sélectionnées dans un plan DITA à partir du menu **Plus d&#39;options** sous Références.
+> Vous pouvez également ouvrir et modifier les propriétés des rubriques sélectionnées dans un plan DITA à partir du menu **Autres options** sous Références.
 
 ## Contenu réutilisable
 
@@ -661,23 +661,23 @@ Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un fichie
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Sélectionnez l’option **Nom de fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Select de l’option **Nom du fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
 Pour ajouter un fichier DITA à votre panneau Contenu réutilisable, utilisez l&#39;une des méthodes suivantes :
 
-- Sélectionnez l’icône **+** en regard de Contenu réutilisable pour ouvrir la boîte de dialogue **Sélectionner un fichier**.
-- Sélectionnez le fichier à ajouter, puis choisissez **Sélectionner**. Vous pouvez également rechercher des fichiers spécifiques à l’aide de l’option de recherche par filtre . Pour plus d’informations, consultez la section [Autres fonctionnalités de l’éditeur](./web-editor-other-features.md).
+- Select l’icône **+** en regard de Contenu réutilisable pour ouvrir la boîte de dialogue **Fichier Select**.
+- Select le fichier à ajouter, puis choisissez **Select**. Vous pouvez également rechercher des fichiers spécifiques à l’aide de l’option de recherche par filtre . Pour plus de détails, consultez [Autres fonctionnalités de l&#39;éditeur](./web-editor-other-features.md).
 
 
 
   ![](images/reusable-content-selection-left-panel.png){width="650"}
 
-  Vous pouvez également utiliser l’icône **Supprimer** pour désélectionner certains fichiers de l’aperçu.
+  Vous pouvez également utiliser l&#39;icône **Supprimer** pour désélectionner certains fichiers de l&#39;aperçu.
 
   ![](images/resusable-content-remove-preview.png){width="650"}
-- Dans la vue Référentiel, sélectionnez l’icône **Options** du fichier souhaité, puis choisissez **Ajouter à** > **Contenu réutilisable** dans le menu contextuel.
+- Dans la vue Référentiel, sélectionnez l’icône **Options** du fichier souhaité et choisissez **Ajouter à** > **Contenu réutilisable** dans le menu contextuel.
 
-- Cliquez avec le bouton droit de la souris sur l’onglet d’un fichier dans l’éditeur pour ouvrir le menu contextuel et sélectionnez **Ajouter à** > **Contenu réutilisable**.
+- Faites un clic droit sur l’onglet d’un fichier dans l’éditeur pour ouvrir le menu contextuel et sélectionnez **Ajouter à** > **Contenu réutilisable**.
 
 Une fois le fichier ajouté, vous pouvez afficher tous les éléments de contenu réutilisables du fichier dans le panneau Contenu réutilisable . Le contenu réutilisable s’affiche avec leur identifiant et leur nom d’élément.
 
@@ -693,21 +693,21 @@ Lorsque vous ajoutez un fichier à la liste Contenu réutilisable , le titre du 
 
 Pour insérer du contenu à partir du panneau Contenu réutilisable, utilisez l’une des méthodes suivantes :
 
-- Placez le pointeur de la souris sur un élément à insérer, sélectionnez l’icône **Options**, puis choisissez **Insérer du contenu réutilisable** dans la liste déroulante.
+- Placez le pointeur de la souris sur un élément à insérer, sélectionnez l’icône **Options** et choisissez **Insérer du contenu réutilisable** dans la liste déroulante.
 
   ![](images/insert-reusable-content_cs.png){width="400"}
 
   >[!NOTE]
   >
-  > Sélectionnez un fichier, puis sélectionnez **Aperçu** dans le menu **Options** pour prévisualiser le fichier sans l’ouvrir. Vous pouvez également prévisualiser les références présentes dans une rubrique. L’ID de référence s’affiche dans la fenêtre.
+  > Select un fichier, puis sélectionnez **Aperçu** dans le menu **Options** pour prévisualiser le fichier sans l&#39;ouvrir. Vous pouvez également prévisualiser les références présentes dans une rubrique. L’ID de référence s’affiche dans la fenêtre.
   >
-  > L’option **Aperçu** est également disponible dans le menu **Options** d’un élément, ce qui vous permet d’obtenir un aperçu rapide de l’élément avant de l’insérer.
+  > L’option **Aperçu** est également disponible dans le menu **Options** d’un élément, ce qui vous donne un aperçu rapide de l’élément avant de l’insérer.
 
 - Faites glisser et déposez l’élément de contenu réutilisable du panneau à l’emplacement souhaité dans votre document.
 
 ## Esquisse
 
-Lorsque vous sélectionnez l’icône **Composition**, vous obtenez la vue hiérarchique des éléments utilisés dans le document.
+Lorsque vous sélectionnez l&#39;icône **Plan**, vous obtenez la vue hiérarchique des éléments utilisés dans le document.
 
 ![](images/outline-view_cs.png){width="300"}
 
@@ -737,30 +737,30 @@ Le mode Plan offre les fonctionnalités suivantes :
 
 >[!NOTE]
 >
->Pour plus d’informations sur l’option Générer un identifiant, Insérer un élément avant ou après l’élément actif et Déplier un élément, consultez [Autres fonctionnalités de l’éditeur](web-editor-other-features.md#).
+>Pour plus d&#39;informations sur Generate ID, Insert element before ou after the current element et Unwrap an element, consultez [Autres fonctionnalités de l&#39;éditeur](web-editor-other-features.md#).
 
 **Afficher la configuration**
 
-À l’aide de l’option **Afficher configurer**, vous pouvez choisir d’afficher les éléments suivants :
+À l&#39;aide de l&#39;option **Afficher la configuration**, vous pouvez choisir d&#39;afficher les éléments suivants :
 
-- **Afficher l’ID** : affiche l’ID de l’élément.
-- **Afficher l’attribut** : affiche l’attribut avec sa valeur.
+- **Afficher l&#39;ID** : affiche l&#39;ID de l&#39;élément.
+- **Afficher l&#39;attribut** : affiche l&#39;attribut avec sa valeur.
 - **Afficher le texte** : affiche le texte. Si le texte comporte plus de 20 caractères, des points de suspension s’affichent.
 
 Si un élément de bloc possède son propre texte, il est affiché avec cet élément de bloc. S’il ne dispose pas de son propre texte, le texte du premier élément enfant est affiché avec cet élément de bloc.
 
 ![](images/outline-view-block-element.png){width="550"}
 
-Si votre administrateur a créé un profil pour les attributs, vous obtiendrez ces attributs ainsi que leurs valeurs configurées. Vous pouvez également attribuer les attributs d’affichage configurés par votre administrateur sous l’onglet **Attributs d’affichage** dans les paramètres de **Workspace** (apparaissant sous la forme **Paramètres** pour **Configuration On-Premise antérieure à la version 5.2**). Les attributs définis pour un élément sont affichés en mode Mise en page et Plan.
+Si votre administrateur a créé un profil pour les attributs, vous obtiendrez ces attributs ainsi que leurs valeurs configurées. Vous pouvez également attribuer les attributs d’affichage configurés par votre administrateur sous l’onglet **Attributs d’affichage** dans les **paramètres de Workspace** (qui apparaissent sous la forme **paramètres** pour la configuration **On-Premise antérieure à la version 5.2**). Les attributs définis pour un élément sont affichés en mode Mise en page et Plan.
 
 
-**Fonction de recherche**
+**Fonctionnalité de recherche**
 
 La fonction de recherche vous permet de rechercher un élément par son nom, son identifiant, son texte ou sa valeur d’attribut.
 
 La recherche ne respecte pas la casse et correspond exactement à la chaîne . Les résultats de la recherche sont triés en fonction de la position de l’élément dans le document.
 
-Vous pouvez rechercher une chaîne dans l’élément s’il est affiché en mode **Plan**. Par exemple, si la chaîne « Adobe » est présente dans le texte de l’élément et est affichée dans le panneau Mode Plan (comme vous l’avez sélectionné **Afficher le texte** dans la liste déroulante Options d’affichage), l’élément conteneur est filtré. Cependant, si le texte n’est pas affiché dans le panneau Mode Plan (car vous n’avez pas sélectionné **Afficher le texte** dans la liste déroulante Options d’affichage), l’élément conteneur n’est pas filtré. De même, la chaîne se trouve dans l’ID ou les attributs si vous les avez sélectionnés.
+Vous pouvez rechercher une chaîne dans l&#39;élément s&#39;il est affiché dans la vue **Plan**. Par exemple, si la chaîne « Adobe » est présente dans le texte de l’élément et est affichée dans le panneau Mode Plan (comme vous avez sélectionné **Afficher le texte** dans la liste déroulante Options d’affichage), l’élément conteneur est filtré. Cependant, si le texte n&#39;est pas affiché dans le panneau Mode Plan (car vous n&#39;avez pas sélectionné **Afficher le texte** dans la liste déroulante Options d&#39;affichage), l&#39;élément contenant n&#39;est pas filtré. De même, la chaîne se trouve dans l’ID ou les attributs si vous les avez sélectionnés.
 
 ## Glossaire
 
@@ -768,7 +768,7 @@ Experience Manager Guides vous permet de créer et d’utiliser facilement des d
 
 ![](images/glossary-panel.png){width="650"}
 
-Pour insérer un terme dans le glossaire, il vous suffit de faire glisser l’entrée du panneau vers l’emplacement souhaité dans la rubrique. Le menu Options d’un terme de glossaire vous permet d’obtenir un **Aperçu** rapide du terme d’entrée, **Copier le chemin** du fichier de terme d’entrée ou de localiser le fichier de terme d’entrée dans le référentiel.
+Pour insérer un terme dans le glossaire, il vous suffit de faire glisser l’entrée du panneau vers l’emplacement souhaité dans la rubrique. Le menu Options d’un terme de glossaire vous permet d’obtenir un **aperçu** rapide du terme d’entrée, un **chemin d’accès** du fichier de terme d’entrée ou de localiser le fichier de terme d’entrée dans le référentiel.
 
 <details>
     <summary> Procédure de recherche et de remplacement de texte dans des abréviations de glossaire </summary>
@@ -776,8 +776,8 @@ Pour insérer un terme dans le glossaire, il vous suffit de faire glisser l’en
 Effectuez les étapes suivantes pour rechercher des termes textuels et les remplacer par des abréviations de glossaire :
 
 1. Ouvrez la rubrique ou le plan DITA dans lequel vous souhaitez rechercher et convertir le texte ou les termes.
-1. Sélectionnez le panneau du glossaire pour afficher les termes du glossaire présents dans le mappage racine. Vous pouvez faire glisser et déposer ces termes pour les ajouter à la rubrique ouverte.
-1. Sélectionnez l’outil **Zone réactive** \( ![](images/hotspot-icon.svg)\) dans le panneau Glossaire pour rechercher et convertir des termes de texte spécifiques en abréviations de glossaire liées. Vous pouvez également l’utiliser pour rechercher des abréviations de glossaires et les convertir en termes textuels.
+1. Select dans le panneau glossaire pour afficher les termes du glossaire présents dans le mappage racine. Vous pouvez faire glisser et déposer ces termes pour les ajouter à la rubrique ouverte.
+1. Select de l’outil **Zone réactive** \( ![](images/hotspot-icon.svg)\) dans le panneau Glossaire pour rechercher et convertir des termes de texte spécifiques en abréviations de glossaire liées. Vous pouvez également l’utiliser pour rechercher des abréviations de glossaires et les convertir en termes textuels.
 
 </details>
 
@@ -787,24 +787,24 @@ Vous pouvez configurer les paramètres suivants de l’outil Zone réactive :
 ![](images/glossary-hotspot-tool.png){width="300"}
 
 
-- **Clés de glossaire** : sélectionnez dans le plan DITA les clés de glossaire à utiliser pour la recherche dans la rubrique sélectionnée. Les clés sélectionnées s’affichent ci-dessous. Vous pouvez supprimer une clé sélectionnée en sélectionnant l’icône **Supprimer**.
+- **Clés de glossaire** : Select les clés de glossaire du plan DITA que vous souhaitez utiliser pour la recherche dans la rubrique sélectionnée. Les clés sélectionnées s’affichent ci-dessous. Vous pouvez supprimer une clé sélectionnée en sélectionnant l’icône **Supprimer**.
 
-- **Rubriques** : sélectionnez la **Rubrique actuelle** ouverte dans l’éditeur, toutes les **Rubriques ouvertes** dans la carte actuelle ou la **Carte actuelle** en cours de modification dans l’éditeur de cartes pour rechercher les termes.
+- **Rubriques** : sélectionnez soit la **rubrique actuelle** ouverte dans l’éditeur, toutes les **rubriques ouvertes** dans le mappage actuel, soit le **mappage actuel** en cours de modification dans l’éditeur de mappages pour rechercher les termes.
 - **Filtrer les rubriques par statut** : vous pouvez choisir de limiter la recherche aux rubriques qui ont le statut de document sélectionné. Les rubriques peuvent avoir le statut Version préliminaire, Modifier, En cours de révision, Approuvé, Révisé, Terminé ou présenter l’un des statuts configurés par l’organisation.
-- **Action** : vous pouvez choisir de rechercher les clés du glossaire **manuellement pour chaque rubrique** ou **automatiquement pour toutes les rubriques**. Si vous choisissez **Manuellement pour chaque rubrique**, il vous invite à confirmer avant de convertir chaque terme de chaque rubrique. Si vous choisissez **Automatiquement pour toutes les rubriques**, tous les termes de toutes les rubriques sont automatiquement convertis.
-- **Convertir** : vous pouvez convertir un terme recherché **Texte en terme glossaire** ou **Terme glossaire en texte.**
-- **Options** : vous pouvez effectuer un choix parmi les options suivantes :
+- **Action** : vous pouvez choisir de rechercher manuellement les clés du glossaire **pour chaque rubrique** ou **automatiquement pour toutes les rubriques**. Si vous choisissez **Manuellement pour chaque rubrique**, il vous invite à confirmer avant de convertir chaque terme de chaque rubrique. Si vous choisissez **Automatiquement pour toutes les rubriques**, tous les termes de toutes les rubriques sont automatiquement convertis.
+- **Convertir** : vous pouvez convertir un **texte recherché en terme de glossaire** ou un **terme de glossaire en texte.**
+- **Options** : vous pouvez choisir parmi les options suivantes :
   - **Correspondance sensible à la casse** : recherche un terme pour trouver la correspondance qui a la même casse. Par exemple, « USB » ne correspond pas à « usb ».
   - **Convertir uniquement la première instance** : si plusieurs instances du terme recherché sont présentes dans une rubrique, seule la première instance est convertie.
   - **Verrouiller le fichier avant la conversion** : le fichier recherché est verrouillé avant la conversion des termes.
   - **Créer une version après la conversion** : une nouvelle version de la rubrique est créée une fois la conversion des termes terminée.
-- Le bouton **Suivant** apparaît si vous sélectionnez l’option **Manuellement pour chaque rubrique**. Sélectionnez **Suivant** pour convertir les termes de chaque rubrique en fonction des paramètres sélectionnés. Il demande la conversion des termes de chaque rubrique et passe au fichier suivant. Vous pouvez choisir de convertir un terme ou de l’ignorer et de passer au terme suivant.
+- Le bouton **Suivant** s&#39;affiche si vous sélectionnez **Manuellement pour chaque rubrique**. Select **Suivant** pour convertir les termes de chaque rubrique en fonction des paramètres sélectionnés. Il demande la conversion des termes de chaque rubrique et passe au fichier suivant. Vous pouvez choisir de convertir un terme ou de l’ignorer et de passer au terme suivant.
 
   ![](images/manual-convert-skip.png){width="300"}
 
-- Le bouton **Convertir** apparaît si vous sélectionnez l’option **Automatiquement pour toutes les rubriques**. Sélectionnez **Convertir** pour convertir tous les termes figurant dans le document en abréviations de glossaire liées.
+- Le bouton **Convertir** apparaît si vous sélectionnez l&#39;option **Automatiquement pour toutes les rubriques**. Select **Convertissez** pour convertir tous les termes figurant dans le document en abréviations de glossaire liées.
 
-Une liste des **Rubriques mises à jour** avec les termes convertis et **Rubriques avec erreur** s’affiche. Passez la souris sur l’icône d’informations près de Rubriques avec erreur pour afficher les détails de l’erreur.
+Une liste des **rubriques mises à jour** avec les termes convertis et des **rubriques comportant une erreur** s&#39;affiche. Passez la souris sur l’icône d’informations près de Rubriques avec erreur pour afficher les détails de l’erreur.
 
 >[!NOTE]
 >
@@ -818,11 +818,11 @@ Vous pouvez également appliquer plusieurs conditions à un élément en faisant
 
 >[!BEGINTABS]
 
->[!TAB Nouvel éditeur]
+>[!TAB Nouvel Éditeur]
 
 ![](images/multiple-conditions-applied_cs-editor-2-0.png){width="650"}
 
->[!TAB Ancien éditeur]
+>[!TAB Ancien Éditeur]
 
 ![](images/multiple-conditions-applied_cs.png){width="650"}
 
@@ -836,11 +836,11 @@ Toutefois, en mode Code, les conditions sont séparées à l’aide d’un déli
 
 >[!BEGINTABS]
 
->[!TAB Nouvel éditeur]
+>[!TAB Nouvel Éditeur]
 
 ![](images/conditional-content-through-panel_cs-editor-2-0.png){width="650"}
 
->[!TAB Ancien éditeur]
+>[!TAB Ancien Éditeur]
 
 ![](images/conditional-content-through-panel_cs.png){width="650"}
 
@@ -855,14 +855,14 @@ Dans la liste Attribut , sélectionnez l’attribut conditionnel à définir, sa
 
 Vous pouvez regrouper les conditions et les structurer dans des dossiers imbriqués. Les groupes vous aident à créer des conditions à plusieurs niveaux et à mieux les organiser pour les utiliser dans le contenu.
 
-Par exemple, vous pouvez créer des groupes de conditions de produits tels que ** et *AEM Guides*. Vous pouvez sélectionner les attributs conditionnels pour les deux groupes. Sous chaque groupe, vous pouvez avoir des valeurs spécifiques telles que *Utilisateur*, *Administrateur*, *Réviseur* et *Auteur*.
+Par exemple, vous pouvez créer des groupes de conditions de produits tels que *Acrobat* et *AEM Guides*. Vous pouvez sélectionner les attributs conditionnels pour les deux groupes. Sous chaque groupe, vous pouvez avoir des valeurs spécifiques telles que *Utilisateur*, *Administrateur*, *Réviseur* et *Auteur*.
 
 >[!NOTE]
 >
 > - Saisissez pour créer un groupe ou sélectionnez un groupe existant pour un attribut particulier.
 > - Les conditions du panneau Conditions sont triées par ordre alphabétique en fonction de leur libellé plutôt que de leur valeur. L’ordre de tri est déterminé par les libellés attribués aux conditions, quelles que soient leurs valeurs correspondantes.
 
-Vous pouvez utiliser des `/` et définir des sous-groupes tels que `AEM Guides/Cloud Service`.
+Vous pouvez utiliser `/` et définir des sous-groupes tels que `AEM Guides/Cloud Service`.
 
 
 
@@ -887,7 +887,7 @@ Experience Manager Guides prend également en charge les mappages de schéma d&#
     <summary> Utilisation du schéma d'objet dans Experience Manager Guides </summary>
 L'exemple suivant montre comment utiliser le schéma d'objet dans Experience Manager Guides.
 
-1. Créez un fichier de schéma d&#39;objet dans un outil de votre choix. Le code XML suivant crée un schéma d’objet qui lie les valeurs de l’attribut `platform`.
+1. Créez un fichier de schéma d&#39;objet dans un outil de votre choix. Le code XML suivant crée un schéma d&#39;objet qui lie les valeurs de l&#39;attribut `platform`.
 
    ```XML
    <?xml version="1.0" encoding="UTF-8"?>
@@ -942,7 +942,7 @@ L'exemple suivant montre comment utiliser le schéma d'objet dans Experience Man
 
 En plus de gérer les énumérations et les définitions d’objet présentes dans le même mappage, Experience Manager Guides offre également la possibilité de définir des énumérations et des définitions d’objet dans deux mappages distincts. Vous pouvez définir une ou plusieurs définitions d’objet dans un mappage et les définitions d’énumération dans un autre mappage, puis ajouter la référence de mappage. Par exemple, le code XML suivant crée des définitions d’objet et d’énumération dans deux mappages distincts.
 
-Les définitions des objets sont définies dans `subject_scheme_map_1.ditamap`
+Les définitions d&#39;objet sont définies dans `subject_scheme_map_1.ditamap`
 
 
 ```XML
@@ -1007,11 +1007,11 @@ La définition de l’énumération est présente dans subject_schema_map_2.dita
         </subjectScheme>
 ```
 
-Ici, les définitions d’objet sont définies dans `subject_scheme_map_1.ditamap` tandis que la définition d’énumération est présente dans `subject_scheme_map_2.ditamap`. La référence à `subject_scheme_map_1.ditamap` est également ajoutée dans `subject_scheme_map_2.ditamap`.
+Ici, les définitions d&#39;objet sont définies dans `subject_scheme_map_1.ditamap` alors que la définition d&#39;énumération est présente dans `subject_scheme_map_2.ditamap`. La référence à `subject_scheme_map_1.ditamap` est également ajoutée dans `subject_scheme_map_2.ditamap`.
 
 >[!NOTE]
 >
-> Comme les `subject_scheme_map_1.ditamap` et les `subject_scheme_map_2.ditamap` sont référencés l’un avec l’autre, les schémas en question sont résolus.
+> Comme `subject_scheme_map_1.ditamap` et `subject_scheme_map_2.ditamap` sont référencés l’un avec l’autre, les schémas d’objet sont résolus.
 
 Les références d’énumération d’objet sont résolues dans l’ordre de priorité suivant :
 
@@ -1027,7 +1027,7 @@ Les références ne sont pas résolues si l’énumération n’est pas trouvée
     <summary> Limiter les valeurs à un élément spécifique </summary>
 
 
-Vous pouvez également limiter les conditions à certains éléments d’une rubrique. Utilisez la balise `<elementdef>` pour définir l’élément et la balise `<attributedef>` pour définir la condition qui peut être appliquée à l’élément.  Si vous n’ajoutez pas la balise `<elementdef>`, vous pouvez appliquer les conditions à tous les éléments.
+Vous pouvez également limiter les conditions à certains éléments d’une rubrique. Utilisez la balise `<elementdef>` pour définir l’élément et la balise `<attributedef>` pour définir la condition qui peut être appliquée à l’élément.  Si vous n&#39;ajoutez pas la balise `<elementdef>`, vous pouvez appliquer les conditions à tous les éléments.
 Par exemple, utilisez l’énumération suivante pour limiter l’attribut `@platform` à l’élément `<shortdesc>`.  Les autres conditions sont visibles pour tous les éléments.
 
 ```XML
@@ -1052,37 +1052,37 @@ Vous pouvez également modifier la valeur du schéma d’objet à l’aide de la
 
 Effectuez les étapes suivantes pour modifier la valeur :
 
-1. Sélectionnez un attribut dans le menu déroulant **Attribut**.
+1. Select un attribut de la liste déroulante **Attribut**.
 1. Sélectionnez **Modifier**.
-1. Sélectionnez la valeur requise dans le menu déroulant **Valeur**.
+1. Select la valeur requise dans la liste déroulante **Valeur**.
 1. Sélectionner **Mettre à jour**.
 
 Vous pouvez également appliquer des valeurs à un attribut en sélectionnant plusieurs valeurs dans la liste déroulante.
 
 >[!BEGINTABS]
 
->[!TAB Nouvel éditeur]
+>[!TAB Nouvel Éditeur]
 
 ![](images/subject-scheme-new.png){width="650"}
 
->[!TAB Ancien éditeur]
+>[!TAB Ancien Éditeur]
 
 ![](images/subject-scheme-right-panel.png){width="550"}
 
 >[!ENDTABS]
 
 
-Vue Source **&#x200B;**
+**Vue Source**
 
 Vous pouvez également modifier les valeurs à partir de la liste déroulante de l’attribut dans la vue Source. La vue Source vous empêche également d’ajouter une valeur incorrecte.
 
 ![](images/subject-scheme-code-error.png){width="550"}
 
-**Afficher et appliquer le schéma d&#39;objet à partir du panneau Conditions**
+**Affichez et appliquez le schéma d&#39;objet à partir du panneau Conditions**
 
 Vous pouvez également afficher et appliquer le schéma d&#39;objet à partir du panneau Conditions.
 
-Pour afficher le schéma d&#39;objet à partir du panneau Conditions, votre administrateur système doit sélectionner l&#39;option **Afficher le schéma d&#39;objet dans le panneau Conditions** sous l&#39;onglet Général dans les paramètres **Workspace** (apparaissant sous la forme **Paramètres** pour **Configuration On-Premise antérieure à la version 5.2**). Pour plus d’informations, voir la [barre d’onglets](./web-editor-tab-bar.md).
+Pour afficher le schéma d&#39;objet à partir du panneau Conditions, votre administrateur système doit sélectionner l&#39;option **Afficher le schéma d&#39;objet dans le panneau Conditions** sous l&#39;onglet Général dans **Paramètres Workspace** (apparaissant comme **Paramètres** pour la configuration On-Premise **antérieure à la version 5.2**). Pour plus de détails, afficher la barre d&#39;onglets [&#128279;](./web-editor-tab-bar.md).
 
 Le panneau Conditions affiche la structure verticale plate des définitions d&#39;objet dans le schéma d&#39;objet.
 
@@ -1103,15 +1103,15 @@ Les fragments de code sont de petits fragments de contenu qui peuvent être réu
 
 Pour ajouter un fragment de code, utilisez l’une des méthodes suivantes :
 
-1. Sélectionnez l’icône **+** en regard de Fragments de code pour ouvrir la boîte de dialogue **Nouveau fragment de code**.
+1. Select de l’icône **+** en regard de Fragments de code pour ouvrir la boîte de dialogue **Nouveau fragment de code**.
 
    ![](images/snippet-new-dialog.png){width="300"}
 
-   Dans la boîte de dialogue Nouveau fragment de code, fournissez un Titre qui s’affiche dans le panneau Fragments de code, une Description, sélectionnez un Format (DITA ou HTML) pour votre contenu et fournissez un code du contenu du fragment de code que vous souhaitez créer. Sélectionnez **Créer** pour enregistrer et créer le fragment de code.
+   Dans la boîte de dialogue Nouveau fragment de code, fournissez un Titre qui s’affiche dans le panneau Fragments de code, une Description, sélectionnez un Format (DITA ou HTML) pour votre contenu et fournissez un code du contenu du fragment de code que vous souhaitez créer. Select **Créer** pour enregistrer et créer le fragment de code.
 
-2. Dans la zone de modification du contenu, cliquez avec le bouton droit de la souris sur le chemin de navigation de l’élément à utiliser comme fragment de code et choisissez **Créer un fragment de code** dans le menu contextuel. La boîte de dialogue Nouveau fragment de code s’affiche avec le code XML de l’élément sélectionné renseigné dans le champ **Contenu**. Saisissez les **Titre** et **Description** pour le fragment de code, puis sélectionnez **Créer** pour enregistrer le fragment de code.
+2. Dans la zone d&#39;édition du contenu, cliquez avec le bouton droit de la souris sur le chemin de navigation de l&#39;élément que vous souhaitez utiliser comme fragment de code et choisissez **Créer un fragment de code** dans le menu contextuel. La boîte de dialogue Nouveau fragment de code s’affiche avec le code XML de l’élément sélectionné renseigné dans le champ **Contenu**. Saisissez les valeurs **Titre** et **Description** pour le fragment de code et sélectionnez **Créer** pour enregistrer le fragment de code.
 
-3. Dans la zone de modification du contenu, cliquez avec le bouton droit de la souris n’importe où sur le contenu à utiliser comme fragment de code et choisissez **Créer un fragment de code** dans le menu contextuel. La boîte de dialogue Nouveau fragment de code s’affiche avec le code XML de l’élément sélectionné renseigné dans le champ **Contenu**. Saisissez les **Titre** et **Description** pour le fragment de code, puis sélectionnez **Créer** pour enregistrer le fragment de code.
+3. Dans la zone de modification du contenu, cliquez avec le bouton droit de la souris n&#39;importe où sur le contenu que vous souhaitez utiliser comme fragment de code et choisissez **Créer un fragment de code** dans le menu contextuel. La boîte de dialogue Nouveau fragment de code apparaît avec le code XML de l&#39;élément sélectionné renseigné dans le champ **Contenu**. Saisissez les valeurs **Titre** et **Description** pour le fragment de code et sélectionnez **Créer** pour enregistrer le fragment de code.
 
    La capture d’écran suivante met en évidence le chemin de navigation et la zone de contenu à partir desquels vous pouvez appeler le menu contextuel.
 
@@ -1121,10 +1121,10 @@ Pour ajouter un fragment de code, utilisez l’une des méthodes suivantes :
 
 Pour insérer un fragment de code, utilisez l’une des méthodes suivantes :
 
-- Sélectionnez un fragment de code dans le panneau Fragments de code et faites-le glisser et déposez-le à l’emplacement souhaité dans votre rubrique. Vous pouvez également utiliser les options de filtre en haut du panneau Fragments de code pour affiner votre vue :
+- Select un fragment de code à partir du panneau Fragments de code et glissez-déposez-le à l’emplacement souhaité dans votre rubrique. Vous pouvez également utiliser les options de filtre en haut du panneau Fragments de code pour affiner votre vue :
 
   - **Afficher tous les extraits** : répertorie tous les extraits disponibles, y compris les formats DITA et HTML.
-  - **Afficher uniquement les fragments de code applicables** : filtre la liste afin d’afficher uniquement les fragments de code pertinents pour la rubrique ou le contexte en cours. Par exemple, si vous travaillez sur une rubrique DITA, les fragments de code HTML seront exclus de la liste pour garantir la précision du contexte.
+  - **Afficher uniquement les fragments de code applicables** : filtre la liste pour afficher uniquement les fragments de code pertinents pour la rubrique ou le contexte en cours. Par exemple, si vous travaillez sur une rubrique DITA, les fragments de code HTML seront exclus de la liste pour garantir la précision du contexte.
 
 - Placez le point d&#39;insertion à l&#39;endroit où vous souhaitez insérer le fragment de code. Dans le menu Options du fragment de code requis, choisissez Insérer un fragment de code.
 
@@ -1137,9 +1137,9 @@ Pour insérer un fragment de code, utilisez l’une des méthodes suivantes :
 
 >[!NOTE]
 >
-> À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d’informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
+> À partir de la version 2026.09.0, Experience Manager Guides offre une expérience de navigation améliorée grâce au chargement paginé. Cette fonctionnalité est activée par défaut. Pour le désactiver, contactez votre équipe du succès client. Pour plus d&#39;informations, voir [Chargement paginé de fichiers et de dossiers](./web-editor-other-features.md#paginated-loading-of-files-and-folders).
 
-Le panneau Modèles n’est disponible que pour les administrateurs et administratrices. Grâce à ce panneau, l’administrateur peut facilement créer et gérer des modèles qui peuvent ensuite être utilisés par les auteurs. Par défaut, les modèles sont classés sous des modèles de type *map* et *topic*.
+Le panneau Modèles n’est disponible que pour les administrateurs et administratrices. Grâce à ce panneau, l’administrateur peut facilement créer et gérer des modèles qui peuvent ensuite être utilisés par les auteurs. Par défaut, les modèles sont classés sous les modèles de type *map* et *topic*.
 
 ![](images/templates-panel_cs.png){width="300"}
 
@@ -1147,9 +1147,9 @@ Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un modèl
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers dans l’éditeur. Sélectionnez l’option **Nom de fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers dans l’éditeur. Select de l’option **Nom du fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
-Pour savoir comment créer des modèles personnalisés, consultez la section [Créer des mappages basés sur des modèles personnalisés](./create-maps-customized-templates.md).
+Pour savoir comment créer des modèles personnalisés, consultez [Créer des mappages basés sur des modèles personnalisés](./create-maps-customized-templates.md).
 
 
 ## Citations
@@ -1160,13 +1160,13 @@ Pour savoir comment créer des modèles personnalisés, consultez la section [Cr
 
 Dans Experience Manager Guides, vous pouvez ajouter et importer des citations et les appliquer à votre contenu. Vous pouvez ajouter ces citations à partir de n’importe quelle source de livres, de sites web et de revues.
 
-Pour plus d’informations, consultez la section [&#x200B; Ajouter et gérer des citations dans votre contenu &#x200B;](./web-editor-apply-citations.md).
+Pour plus de détails, consultez [Ajouter et gérer des citations dans votre contenu](./web-editor-apply-citations.md).
 
 ## Variables de langue
 
 Experience Manager Guides permet d’utiliser des variables de langue dans la sortie Native PDF. Vous pouvez utiliser des variables de langue pour définir des chaînes localisées dans la sortie PDF ou pour localiser du texte statique dans les modèles de sortie. Vous pouvez utiliser des styles CSS pour localiser les chaînes provenant d’un fichier CSS.
 
-Pour plus d’informations, consultez la section [Prise en charge des variables de langue](../native-pdf/native-pdf-language-variables.md).
+Pour plus d&#39;informations, consultez [Prise en charge des variables de langue](../native-pdf/native-pdf-language-variables.md).
 
 ## Variables
 
@@ -1181,17 +1181,17 @@ Par défaut, vous pouvez afficher les fichiers par titres. Pointez sur un fichie
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des noms de fichier dans l’éditeur. Sélectionnez l’option **Nom de fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des noms de fichier dans l’éditeur. Select de l’option **Nom du fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
 La fonction Rechercher et remplacer peut être utilisée dans deux modes distincts, en fonction de vos besoins :
 
-- **En mode Source :** la recherche analyse non seulement le contenu visible, mais également le contenu source sous-jacent (structure XML, y compris les éléments, les balises et les valeurs d’attribut) de la chaîne recherchée. Ce mode permet d’assurer une recherche complète sur l’ensemble du contenu. Pour utiliser cette fonctionnalité, vous devez activer l’option **Utiliser le mode source** disponible dans le panneau Rechercher et remplacer .
+- **En mode Source :** La recherche analyse non seulement le contenu visible, mais également le contenu source sous-jacent (structure XML, y compris les éléments, les balises et les valeurs d’attribut) de la chaîne recherchée. Ce mode permet d’assurer une recherche complète sur l’ensemble du contenu. Pour utiliser cette fonctionnalité, vous devez activer l’option **Utiliser le mode source** disponible dans le panneau Rechercher et remplacer.
 
   >[!NOTE]
   >
-  > La fonctionnalité **Utiliser le mode source** est disponible dans Experience Manager Guides as a Cloud Service version 2026.01.0 et pour la configuration On-Premise avec version 5.2. Pour utiliser cette fonctionnalité, vous devez d’abord indexer votre contenu en fonction de la configuration que vous utilisez.
+  > La fonctionnalité **Utiliser le mode source** est disponible dans Experience Manager Guides as a Cloud Service version 2026.01.0 et pour la configuration On-Premise version 5.2. Pour utiliser cette fonctionnalité, vous devez d’abord indexer votre contenu en fonction de la configuration que vous utilisez.
   > - **Pour les services cloud** : un déploiement d’index personnalisé doit être effectué. Pour plus d’informations, consultez [Déploiement d’un index personnalisé](/help/product-guide/cs-install-guide/custom-indexing.md). Une fois l’opération terminée, contactez votre équipe du succès client pour activer cette fonctionnalité.
-  > - **Pour On-Premise** : la réindexation du contenu existant est nécessaire avant que la fonctionnalité puisse être utilisée. Pour plus d’informations, consultez la section [Réindexation du contenu](/help/product-guide/install-guide/custom-indexing-prem.md). Une fois l’opération terminée, contactez votre équipe du succès client pour activer cette fonctionnalité.
+  > - **Pour On-Premise** : une réindexation du contenu existant est nécessaire avant que la fonctionnalité puisse être utilisée. Pour plus d’informations, consultez [Réindexation du contenu](/help/product-guide/install-guide/custom-indexing-prem.md). Une fois l’opération terminée, contactez votre équipe du succès client pour activer cette fonctionnalité.
 
   ![](images/find-replace-new.png)
 
@@ -1203,23 +1203,23 @@ La fonction Rechercher et remplacer peut être utilisée dans deux modes distinc
 Pour effectuer la recherche globale et remplacer par le mode Source, procédez comme suit :
 
 1. Ouvrez le panneau global **Rechercher et remplacer**.
-1. Activez l’option **Utiliser le mode source**.
-1. Sélectionnez la liste déroulante **Chemin d’accès** et sélectionnez l’une des options suivantes pour effectuer la recherche.
+1. Activez l&#39;option **Utiliser le mode source**.
+1. Select la liste déroulante **Chemin** et sélectionnez l’une des options suivantes pour effectuer la recherche.
 
    - **Chemin** : pour effectuer une recherche sur le chemin sélectionné
-   - **Map** : pour effectuer une recherche dans un mappage spécifique à partir du référentiel ou des collections.
-   - **Mappage actuel** : pour effectuer une recherche dans le mappage actuellement ouvert
+   - **Mappage** : pour rechercher un mappage spécifique à partir du référentiel ou des collections
+   - **Mappage actuel** : pour rechercher dans le mappage actuellement ouvert
 
    ![](images/path-dropdown-source-mode.png){width="350"}
 
 
-1. Saisissez la chaîne de recherche dans le champ **Rechercher**. Pour réduire les résultats, sélectionnez l’icône **Filtrer** à côté du champ Rechercher et sélectionnez les filtres suivants :
+1. Saisissez la chaîne de recherche dans le champ **Rechercher**. Pour réduire les résultats, sélectionnez l’icône **Filtrer** en regard du champ Rechercher et sélectionnez les filtres souhaités suivants :
 
    ![](images/find-filters-source-mode.png){width="350"}
 
-   - **Type de fichier** : sélectionnez le type de fichier ; **Rubriques** et **Cartes** où vous souhaitez effectuer une recherche dans le texte
+   - **Type de fichier** : choisissez le type de fichier ; **Rubriques** et **Cartes** où vous souhaitez rechercher le texte
    - **État du document** : vous pouvez sélectionner un état de document dans les options disponibles. Les options d’état du document affichées sont dérivées des profils de dossier. Ils représentent l’ensemble combiné de tous les états de document possibles dans ces profils. Les états par défaut sont En cours de révision, Terminé, Brouillon, Approuvé, Modifier et Révisé.
-   - **Dernière modification** : filtrez le contenu en fonction de la date de modification. Sélectionnez une période dans le calendrier ou choisissez l’une des options de période suivantes :
+   - **Dernière modification** : filtrez le contenu en fonction de la date de modification. Select une période dans le calendrier ou choisissez l’une des options de période suivantes :
 
      - Au cours des 2 dernières heures
      - La semaine dernière
@@ -1227,41 +1227,41 @@ Pour effectuer la recherche globale et remplacer par le mode Source, procédez c
      - L&#39;année dernière
    - **Autres** : vous pouvez configurer les éléments suivants :
      - **Balises** : filtrez le contenu en fonction des balises.
-     - **Recherche sensible à la casse** : permet de rechercher en s’assurant que les résultats correspondent à la casse exacte spécifiée.
-     - **Répertorier les fichiers verrouillés par d’autres utilisateurs** : affiche les fichiers actuellement verrouillés par d’autres utilisateurs et utilisatrices, empêchant les modifications tant que le verrouillage n’est pas désactivé.
+     - **Recherche sensible à la casse** : active la recherche en veillant à ce que les résultats correspondent à la casse exacte spécifiée.
+     - **Liste des fichiers verrouillés par d’autres utilisateurs** : affiche les fichiers actuellement verrouillés par d’autres utilisateurs, empêchant les modifications tant que le verrouillage n’est pas désactivé.
 
-1. Appuyez sur la touche Entrée ou sélectionnez l’icône **Rechercher** pour effectuer la recherche.
+1. Appuyez sur Entrée ou sélectionnez l’icône **Rechercher** pour effectuer la recherche.
 
    ![](images/search-icon.png){width="350"}
 
-1. Sélectionnez un fichier dans la liste des résultats de la recherche. Le fichier s’ouvre dans la vue Source avec le terme recherché en surbrillance dans le contenu.
+1. Select un fichier depuis la liste des résultats de la recherche. Le fichier s’ouvre dans la vue Source avec le terme recherché en surbrillance dans le contenu.
 
-1. Saisissez le terme à utiliser en remplacement dans le champ **Remplacer par**. Pour personnaliser la manière dont les remplacements sont appliqués, cliquez sur l’icône **Paramètres** en regard du champ et sélectionnez l’une des options disponibles.
+1. Saisissez le terme à utiliser comme remplacement dans le champ **Remplacer par**. Pour personnaliser la manière dont les remplacements sont appliqués, cliquez sur l’icône **Paramètres** en regard du champ et choisissez l’une des options disponibles.
 
-   - **Remplacer les fichiers déverrouillés** : sélectionnez cette option pour autoriser le remplacement dans les fichiers déverrouillés.
+   - **Remplacer les fichiers déverrouillés** : Select cette option pour autoriser le remplacement dans les fichiers déverrouillés.
 
-   - **Créer une version après le remplacement** : sélectionnez cette option si vous souhaitez créer une nouvelle version de la rubrique dans laquelle vous choisissez de remplacer le texte. Vous pouvez également fournir des commentaires sur la version qui seront ajoutés avec chaque fichier mis à jour. Si vous ne sélectionnez pas cette option, les modifications sont enregistrées dans la version actuelle de la rubrique et aucune nouvelle version n&#39;est créée.
+   - **Créer une nouvelle version après le remplacement** : cette option est Select si vous souhaitez créer une nouvelle version de la rubrique dans laquelle vous choisissez de remplacer le texte. Vous pouvez également fournir des commentaires sur la version qui seront ajoutés avec chaque fichier mis à jour. Si vous ne sélectionnez pas cette option, les modifications sont enregistrées dans la version actuelle de la rubrique et aucune nouvelle version n&#39;est créée.
 
    ![](images/replace-settings-source-mode.png){width="350"}
 
 
-1. Sélectionnez **Remplacer l’occurrence** pour remplacer la chaîne de recherche actuellement mise en surbrillance dans la rubrique ou sélectionnez les flèches supérieure et inférieure pour passer à l’occurrence suivante ou précédente du texte.
+1. Select **Remplacer l’occurrence** pour remplacer la chaîne de recherche actuellement mise en surbrillance dans la rubrique ou sélectionnez les flèches supérieure et inférieure pour passer à l’occurrence suivante ou précédente du texte.
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Sélectionnez **Tout remplacer** pour remplacer toutes les occurrences de la chaîne recherchée dans tous les fichiers recherchés par la chaîne de remplacement spécifiée en une seule fois. Une notification vous sera présentée une fois toutes les occurrences remplacées.
+1. Select **Remplacez tout** pour remplacer toutes les occurrences de la chaîne recherchée dans tous les fichiers recherchés par la chaîne de remplacement spécifiée en une seule fois. Une notification vous sera présentée une fois toutes les occurrences remplacées.
 
    ![](images/replace-all.png){width="350"}
 
    >[!NOTE]
    >
-   >Pour activer le bouton **Tout remplacer**, l’administrateur de profils de dossiers ou l’administrateur système doit sélectionner l’option **Tout remplacer** sous l’onglet **Général** dans les paramètres de **Workspace** (apparaissant sous la forme **Paramètres** pour **Configuration On-Premise avant la version 5.2**).
+   >Pour activer le bouton **Remplacer tout**, l’administrateur de votre profil de dossier ou l’administrateur système doit sélectionner l’option **Activer tout remplacer** sous l’onglet **Général** dans **Paramètres Workspace** (apparaissant sous la forme **Paramètres** pour la configuration On-Premise **antérieure à la version 5.2**).
 
-1. Vous pouvez également pointer sur un fichier de la liste des résultats de recherche pour afficher l’icône **Tout remplacer dans le fichier** située à droite, qui vous permet de remplacer toutes les occurrences du terme dans un seul fichier.
+1. Vous pouvez également pointer sur un fichier de la liste des résultats de recherche pour afficher l’icône **Tout remplacer dans le fichier** située à droite, qui permet de remplacer toutes les occurrences du terme dans un seul fichier.
 
    >[!NOTE]
    >
-   > L’icône **Supprimer** s’affiche également pour supprimer le fichier des résultats de la recherche. Les fichiers que vous supprimez sont retirés de la liste et le terme recherché n’y est pas remplacé.
+   > Vous obtenez également l’icône **Supprimer** pour supprimer le fichier des résultats de la recherche. Les fichiers que vous supprimez sont retirés de la liste et le terme recherché n’y est pas remplacé.
 
    ![](images/replace-all-in-file.png){width="350"}
 
@@ -1277,7 +1277,7 @@ Une seule opération de remplacement complet peut être effectuée à la fois da
 
 <br>
 
-- **Sans mode Source :** la recherche est limitée au texte affiché dans la vue Auteur et se concentre uniquement sur le contenu visible sans tenir compte du contenu source comme les éléments ou attributs XML. Ce mode est idéal pour des recherches rapides et axées uniquement sur le contenu.
+- **Sans mode Source :** la recherche est limitée au texte affiché dans la vue Auteur et se concentre uniquement sur le contenu visible en ignorant le contenu source comme les éléments ou attributs XML. Ce mode est idéal pour des recherches rapides et axées uniquement sur le contenu.
 
   ![](images/map-find-replace-without-source-mode.png)
 
@@ -1289,55 +1289,55 @@ Une seule opération de remplacement complet peut être effectuée à la fois da
 Pour effectuer la recherche et le remplacement globaux sans le mode Source, procédez comme suit :
 
 1. Ouvrez le panneau global **Rechercher et remplacer**.
-1. Sélectionnez la liste déroulante **Chemin d’accès** et choisissez l’une des options suivantes pour effectuer la recherche.
+1. Select la liste déroulante **Chemin** et choisissez l’une des options suivantes pour effectuer la recherche.
 
    - **Chemin** : pour effectuer une recherche sur le chemin sélectionné
-   - **Map** : pour effectuer une recherche dans un mappage spécifique à partir du référentiel ou des collections.
-   - **Mappage actuel** : pour effectuer une recherche dans le mappage actuellement ouvert
+   - **Mappage** : pour rechercher un mappage spécifique à partir du référentiel ou des collections
+   - **Mappage actuel** : pour rechercher dans le mappage actuellement ouvert
 
    ![](images/path-dropdown.png){width="350"}
 
-1. Saisissez la chaîne de recherche dans le champ **Rechercher**. Pour réduire les résultats, sélectionnez l’icône **Filtrer** à côté du champ Rechercher et sélectionnez les filtres suivants :
+1. Saisissez la chaîne de recherche dans le champ **Rechercher**. Pour réduire les résultats, sélectionnez l’icône **Filtrer** en regard du champ Rechercher et sélectionnez les filtres souhaités suivants :
 
 
-   - **Mots entiers uniquement** : sélectionnez cette option si vous souhaitez rechercher toute la chaîne de recherche. Par exemple, si vous saisissez « over » dans la chaîne de recherche, le résultat de la recherche renvoie tous les fichiers contenant des mots tels que over et overview. Si vous souhaitez restreindre votre recherche pour renvoyer le terme exact saisi, sélectionnez cette option.
+   - **Mots entiers uniquement** : Select cette option si vous souhaitez rechercher la chaîne de recherche complète. Par exemple, si vous saisissez « over » dans la chaîne de recherche, le résultat de la recherche renvoie tous les fichiers contenant des mots tels que over et overview. Si vous souhaitez restreindre votre recherche pour renvoyer le terme exact saisi, sélectionnez cette option.
 
-   - **Inclure les références indirectes** : sélectionnez cette option si vous souhaitez rechercher la chaîne dans les références indirectes également dans le plan DITA. Par défaut, cette option est désactivée afin que la recherche soit effectuée uniquement sur les références directes.
+   - **Inclure les références indirectes** : Select cette option si vous souhaitez rechercher la chaîne dans les références indirectes également dans le plan DITA. Par défaut, cette option est désactivée afin que la recherche soit effectuée uniquement sur les références directes.
 
    ![](images/find-filters.png){width="350"}
 
-1. Appuyez sur la touche Entrée ou sélectionnez l’icône **Rechercher** pour effectuer la recherche.
+1. Appuyez sur Entrée ou sélectionnez l’icône **Rechercher** pour effectuer la recherche.
 
    ![](images/search-icon.png){width="350"}
 
-1. Sélectionnez un fichier dans la liste des résultats de la recherche. Le fichier s’ouvre dans la vue Auteur de la zone d’édition du contenu avec le terme recherché en surbrillance dans le contenu.
+1. Select un fichier depuis la liste des résultats de la recherche. Le fichier s’ouvre dans la vue Auteur de la zone d’édition du contenu avec le terme recherché en surbrillance dans le contenu.
 
-1. Saisissez le terme à utiliser en remplacement dans le champ **Remplacer par**. Pour personnaliser la manière dont les remplacements sont appliqués, cliquez sur l’icône **Paramètres** en regard du champ et sélectionnez l’une des options disponibles.
+1. Saisissez le terme à utiliser comme remplacement dans le champ **Remplacer par**. Pour personnaliser la manière dont les remplacements sont appliqués, cliquez sur l’icône **Paramètres** en regard du champ et choisissez l’une des options disponibles.
 
-   - **Verrouiller le fichier avant de le remplacer** : sélectionnez cette option si vous souhaitez verrouiller automatiquement un fichier avant de remplacer la chaîne de recherche. Ce paramètre est plus pertinent si votre administrateur a activé la configuration pour verrouiller un fichier avant de le modifier. Lorsque le paramètre principal est activé, vous devez sélectionner cette option. Cela empêche la boîte de dialogue de verrouillage de fichier de vous inviter à verrouiller chaque fichier avant d’apporter une modification. Si vous ne sélectionnez pas cette option, une invite s’affiche avant l’ouverture d’un fichier en vue de le modifier.
+   - **Verrouiller le fichier avant de remplacer** : cette option permet de Select si vous souhaitez verrouiller un fichier automatiquement avant de remplacer la chaîne de recherche. Ce paramètre est plus pertinent si votre administrateur a activé la configuration pour verrouiller un fichier avant de le modifier. Lorsque le paramètre principal est activé, vous devez sélectionner cette option. Cela empêche la boîte de dialogue de verrouillage de fichier de vous inviter à verrouiller chaque fichier avant d’apporter une modification. Si vous ne sélectionnez pas cette option, une invite s’affiche avant l’ouverture d’un fichier en vue de le modifier.
 
-   - **Créer une version après le remplacement** : sélectionnez cette option si vous souhaitez créer une nouvelle version de la rubrique dans laquelle vous choisissez de remplacer le texte. Vous pouvez également fournir des commentaires sur la version qui seront ajoutés avec chaque fichier mis à jour. Si vous ne sélectionnez pas cette option, les modifications sont enregistrées dans la version actuelle de la rubrique et aucune nouvelle version n&#39;est créée.
+   - **Créer une nouvelle version après le remplacement** : cette option est Select si vous souhaitez créer une nouvelle version de la rubrique dans laquelle vous choisissez de remplacer le texte. Vous pouvez également fournir des commentaires sur la version qui seront ajoutés avec chaque fichier mis à jour. Si vous ne sélectionnez pas cette option, les modifications sont enregistrées dans la version actuelle de la rubrique et aucune nouvelle version n&#39;est créée.
 
    ![](images/replace-settings.png){width="350"}
 
 
-1. Sélectionnez **Remplacer l’occurrence** pour remplacer la chaîne de recherche actuellement mise en surbrillance dans la rubrique ou sélectionnez les flèches supérieure et inférieure pour passer à l’occurrence suivante ou précédente du texte
+1. Select **Remplacer l’occurrence** pour remplacer la chaîne de recherche actuellement mise en surbrillance dans la rubrique ou sélectionner les flèches supérieure et inférieure pour passer à l’occurrence suivante ou précédente du texte
 
    ![](images/replace-occurrence.png){width="350"}
 
-1. Sélectionnez **Tout remplacer** pour remplacer toutes les occurrences du terme recherché dans un seul fichier par le terme à remplacer en une seule fois. Une notification vous sera présentée après le remplacement de toutes les occurrences dans le fichier sélectionné.
+1. Select **Remplacez tout** pour remplacer toutes les occurrences du terme recherché dans un seul fichier par le terme remplacé en une seule fois. Une notification vous sera présentée après le remplacement de toutes les occurrences dans le fichier sélectionné.
 
    >[!NOTE]
    >
-   > Pour activer l’icône Then **Replace all**, l’administrateur de profil de dossier ou l’administrateur système doit sélectionner l’option **Activer tout remplacer** sous l’onglet **Général** dans les paramètres de **Workspace** (apparaissant sous la forme **Paramètres** pour **Configuration On-Premise antérieure à la version 5.2**). Si des erreurs se produisent lors de l&#39;opération de remplacement, ces fichiers seront ignorés en raison de problèmes d&#39;analyse XML ou d&#39;erreurs liées à DITA.
+   > Pour activer l’icône Alors **Remplacer tout**, votre administrateur de profil de dossier ou votre administrateur système doit sélectionner l’option **Activer tout remplacer** sous l’onglet **Général** dans **Paramètres Workspace** (apparaissant sous la forme **Paramètres** pour la **Configuration On-Premise antérieure à la version 5.2**). Si des erreurs se produisent lors de l&#39;opération de remplacement, ces fichiers seront ignorés en raison de problèmes d&#39;analyse XML ou d&#39;erreurs liées à DITA.
 
    ![](images/replace-all.png){width="350"}
 
-1. Vous pouvez également pointer sur un fichier de la liste des résultats de recherche pour afficher l’icône **Tout remplacer dans le fichier** située à droite, qui vous permet de remplacer toutes les occurrences du terme dans un seul fichier.
+1. Vous pouvez également pointer sur un fichier de la liste des résultats de recherche pour afficher l’icône **Tout remplacer dans le fichier** située à droite, qui permet de remplacer toutes les occurrences du terme dans un seul fichier.
 
    >[!NOTE]
    >
-   > L’icône **Supprimer** s’affiche également pour supprimer le fichier des résultats de la recherche. Les fichiers que vous supprimez sont retirés de la liste et le terme recherché n’y est pas remplacé.
+   > Vous obtenez également l’icône **Supprimer** pour supprimer le fichier des résultats de la recherche. Les fichiers que vous supprimez sont retirés de la liste et le terme recherché n’y est pas remplacé.
 
    ![](images/replace-all-in-file-no-source.png){width="350"}
 
@@ -1345,7 +1345,7 @@ Une seule opération de remplacement complet peut être effectuée à la fois da
 
 ![](images/replace-all-in-progress.png){width="350"}
 
-Vous pouvez également utiliser l&#39;option **Rechercher dans la carte** du menu **Options** d&#39;une carte pour rechercher et remplacer du texte dans une carte. Cette option s’affiche pour un mappage ouvert dans le panneau Référentiel ou dans la vue de mappage.
+Vous pouvez également utiliser l’option **Rechercher dans le mappage** du menu **Options** d’un mappage pour rechercher et remplacer du texte dans un mappage. Cette option s’affiche pour un mappage ouvert dans le panneau Référentiel ou dans la vue de mappage.
 
 ![](images/map-options-menu.png){width="650"}
 
@@ -1353,7 +1353,7 @@ Vous pouvez également utiliser l&#39;option **Rechercher dans la carte** du men
 
 ## Modèles PDF
 
-Permet d’utiliser divers modèles PDF. Pour plus de détails, consultez [les modèles &#x200B;](../native-pdf/pdf-template.md).
+Permet d’utiliser divers modèles PDF. Pour plus d’informations, consultez les [modèles PDF](../native-pdf/pdf-template.md).
 
 ## Révision
 
@@ -1363,7 +1363,7 @@ Le panneau de révision affiche les tâches de révision. Par défaut, vous pouv
 
 >[!NOTE]
 >
-> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Sélectionnez l’option **Nom de fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
+> En tant qu’administrateur, vous pouvez également choisir d’afficher la liste des fichiers par nom de fichier dans l’éditeur. Select de l’option **Nom du fichier** de la section **Configuration de l’affichage des fichiers de l’éditeur** dans **Préférences utilisateur**.
 
 En tant qu’auteur, vous pouvez ajouter des commentaires dans une rubrique à l’aide de l’éditeur.
 
@@ -1373,11 +1373,11 @@ En tant qu’auteur, vous pouvez ajouter des commentaires dans une rubrique à l
 
 Pour afficher les commentaires de révision dans les tâches de révision actives présentes dans vos projets, procédez comme suit :
 
-1. Sélectionnez Révision dans le panneau de gauche. Le panneau **Révision** s’ouvre.  Tous les projets de révision et les tâches de révision actives au sein des projets de révision dont vous faites partie s’affichent.
+1. Select Review (Révision) dans le panneau de gauche. Le panneau **Réviser** s’ouvre.  Tous les projets de révision et les tâches de révision actives au sein des projets de révision dont vous faites partie s’affichent.
 
    ![](images/web-editor-review-panel.png){width="300"}
-1. Sélectionnez un projet de révision, puis sélectionnez une tâche de révision dans la liste pour l’ouvrir.
-1. Vous pouvez sélectionner l’icône **Ouvrir le tableau de bord du projet** pour ouvrir le projet dans la console **Projets**.
+1. Select un projet de révision, puis sélectionnez une tâche de révision dans la liste pour l’ouvrir.
+1. Sélectionnez l’icône **Ouvrir le tableau de bord du projet** pour ouvrir le projet dans la console **Projets**.
 
    ![](images/web-editor-project-dashboard.png){width="300"}
 
@@ -1385,14 +1385,14 @@ Pour afficher les commentaires de révision dans les tâches de révision active
 
    - Saisissez le terme ou le texte à rechercher dans le titre du projet. Appuyez ensuite sur Entrée pour effectuer la recherche. Par exemple, vous pouvez rechercher tous les projets dont le titre contient le terme « espace ».
 
-   - Sélectionnez ![](images/filter-search-icon.svg) pour ouvrir la boîte de dialogue **Filtre**. Vous pouvez sélectionner tous les projets ou uniquement des projets spécifiques. Les projets sélectionnés sont répertoriés dans le panneau **Révision**.
+   - Select ![](images/filter-search-icon.svg) pour ouvrir la boîte de dialogue **Filtrer**. Vous pouvez sélectionner tous les projets ou uniquement des projets spécifiques. Les projets sélectionnés sont répertoriés dans le panneau **Révision**.
 
      ![](images/active-review-select-project.png){width="300"}
 
      La boîte de dialogue **Filtre** comprend également les options suivantes, qui peuvent être activées ou désactivées à l’aide du bouton (bascule) :
 
      - **Tâches que j’ai lancées** : lorsqu’elle est activée, affiche uniquement les tâches que vous avez lancées.
-     - **Afficher uniquement les tâches actives** : lorsqu’elle est activée, cette option filtre la liste des projets afin d’afficher uniquement les tâches actuellement actives.
+     - **Afficher uniquement les tâches actives** : lorsqu’elle est activée, cette option filtre la liste des projets pour n’afficher que les tâches actuellement actives.
 
      Par défaut, les deux options sont désactivées. En outre, l’état de basculement sélectionné est conservé même après l’actualisation de la page.
 
@@ -1407,11 +1407,11 @@ Pour afficher les commentaires de révision dans les tâches de révision active
 
    >[!NOTE]
    > 
-   > Le panneau **Révision** et le panneau **Commentaires** sont synchronisés en tout temps. Dans le panneau Commentaires, les commentaires sont chargés en fonction de la tâche de révision chargée dans le panneau Révision.
+   > Le panneau **Révision** et le panneau **Commentaires** sont synchronisés en permanence. Dans le panneau Commentaires, les commentaires sont chargés en fonction de la tâche de révision chargée dans le panneau Révision.
    >Vous pouvez afficher les tâches de révision fermées dans le rail gauche du panneau de révision avec les tâches de révision actives.
    >De plus, pour une tâche de révision fermée, vous pouvez afficher les commentaires de révision dans le panneau Commentaires à droite, mais les boutons **Importer les commentaires** et **Rétablir la version** sont désactivés.
-   >Pour plus d’informations sur la manière de répondre aux commentaires, voir [Commentaires de révision d’adresse](review-address-review-comments.md#).
+   >Pour plus d&#39;informations sur la façon de traiter les commentaires, consultez les [commentaires de révision d&#39;adresse](review-address-review-comments.md#).
 
 </details>
 
-**Rubrique parente :**&#x200B;[&#x200B; Présentation de l’éditeur](web-editor.md)
+**Rubrique parente :**&#x200B;[&#x200B; Présentation de l&#39;éditeur](web-editor.md)
