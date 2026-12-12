@@ -19,7 +19,7 @@ Au cours de cette session, vous apprendrez à utiliser les API d’AEM Guides po
 
 ## Enregistrement de session
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509174?captions=fre_fr)
 
 ## Tons clairs
 
