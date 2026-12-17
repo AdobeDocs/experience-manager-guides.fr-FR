@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: aa4de29e96d7e140730c6c36c925b906429944f8
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '913'
-ht-degree: 3%
+source-wordcount: '926'
+ht-degree: 4%
 ---
 # Instructions de mise à niveau vers la version 5.2.0 Service Pack 3 (novembre 2026)
 
@@ -40,7 +40,7 @@ Utilisez les ressources suivantes lors du développement de modules externes Jav
 |---|---|---|----|
 | 5.2.0 Service Pack 3 (UUID) | 5.2.2 | [API AEM Guides SDK 5.2.2](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/5.2.2/) | [Javadoc 5.2.2](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html) |
 
-Pour plus d’informations, consultez [Configurer et utiliser le fichier JAR de l’API à partir du référentiel central Maven](https://experienceleague.adobe.com/fr/docs/experience-manager-guides/using/api-reference/introduction).
+Pour plus d’informations, consultez [Configurer et utiliser le fichier JAR de l’API à partir du référentiel central Maven](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction).
 
 
 ### FrameMaker et FrameMaker Publishing Server
@@ -53,6 +53,7 @@ Pour plus d’informations, consultez [Configurer et utiliser le fichier JAR de 
 
 | Version | Fenêtres du connecteur d&#39;oxygène | Mac du connecteur d&#39;oxygène | Modifier dans Oxygen Windows | Modifier dans Oxygen Mac |
 | --- | --- | --- |--- |--- |
+| 5.2.0 Service Pack 3 (UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2,3 | 2,3 |
 | 5.2.0 Service Pack 3 (UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2,3 | 2,3 |
 
 ### Version du modèle de la base de connaissances
@@ -85,7 +86,7 @@ Vous pouvez facilement mettre à niveau votre version actuelle de Experience Man
 >
 > - **Pour AEM 6.5 LTS** : le pack de services 3 de Experience Manager Guides 5.2.0 est pris en charge uniquement avec le pack de services 2 d’AEM 6.5 LTS.
 > - **Pour AEM 6.5** : le pack de services 3 de Experience Manager Guides 5.2.0 est pris en charge uniquement avec les packs de services 24, 23 et 22 d’AEM 6.5.
-> - Si vous utilisez actuellement AEM 6.5 et envisagez de passer à AEM 6.5 LTS, veillez à effectuer d’abord la mise à niveau d’AEM avant de poursuivre la mise à niveau vers Experience Manager Guides 5.2.0. Pour plus d’informations, consultez [Mise à niveau vers Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/fr/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
+> - Si vous utilisez actuellement AEM 6.5 et envisagez de passer à AEM 6.5 LTS, veillez à effectuer d’abord la mise à niveau d’AEM avant de poursuivre la mise à niveau vers Experience Manager Guides 5.2.0. Pour plus d’informations, consultez [Mise à niveau vers Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
 > - Si vous utilisez actuellement AEM 6.5 et envisagez de passer à AEM 6.5 Service Pack 24 ou une version ultérieure, veillez d’abord à effectuer la mise à niveau d’AEM. Une fois que vous avez terminé, réinstallez Experience Manager Guides 5.2.0. avant d’installer Experience Manager Guides 5.2.1.
 
 Avant de procéder à la mise à niveau vers la version 5.2.0 Service Pack 3 de Experience Manager Guides, vous devez tenir compte des points suivants :

@@ -14,9 +14,9 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 1%
 ---
 # Correction de problèmes dans la version 5.2.0 Service Pack 3 (novembre 2026)
@@ -56,7 +56,7 @@ Découvrez les [instructions de mise à niveau pour le pack de services 3 versio
 
 ## Ligne de base
 
-- La sélection de la ligne de base enregistrée d’un paramètre prédéfini s’affiche incorrectement comme *Aucune ligne de base* après la suppression de la ligne de base ou pendant la création d’une ligne de base dynamique. (GUIDES-52690)
+- La sélection de la ligne de base enregistrée d&#39;un paramètre prédéfini s&#39;affiche incorrectement comme *Aucune ligne de base* une fois la ligne de base supprimée ou pendant la création d&#39;une ligne de base dynamique. (GUIDES-52690)
 - Dans certains cas, les lignes de base dynamiques restent bloquées à l&#39;état de traitement après un échec de reconstruction, ce qui entraîne l&#39;utilisation de versions de rubrique et de mappage obsolètes par la génération d&#39;export et de sortie sans afficher d&#39;erreur. (GUIDES-56739)
 
 ## Révision
@@ -69,6 +69,11 @@ Découvrez les [instructions de mise à niveau pour le pack de services 3 versio
 - L&#39;API Move, l&#39;API Rename et l&#39;interface utilisateur Assets empêchent de renommer une ressource DITA avec un nom de fichier basé sur une GUID en un nom de fichier lisible par l&#39;utilisateur. Assets peut désormais être renommé en noms de fichier lisibles par l’utilisateur, mais le changement de nom d’un fichier basé sur une GUID en un autre basé sur une GUID n’est toujours pas autorisé. (GUIDES-43006, GUIDES-59684)
 - Lorsqu&#39;une ressource non DITA, telle qu&#39;une image, qui a été migrée d&#39;une configuration non-UUID vers une configuration UUID est rétablie ou branchée sur une autre version, son UUID change. Les références existantes à la ressource ne sont plus résolues et l’image apparaît endommagée dans les rubriques qui y font référence. (GUIDES-58414)
 - L’installation du pack de services Experience Manager Guides supprime les outils externes précédemment installés, tels qu’ACS Commons, de la section **Outils** d’AEM. (GUIDES-60365)
+
+## Connecteur D&#39;Oxygène
+
+- Lors de l&#39;ouverture d&#39;un plan DITA volumineux dans Oxygen XML Author à l&#39;aide du connecteur AEM Guides UUID, Oxygen ne répond plus et l&#39;extraction du plan prend plus de temps que prévu. (GUIDES-13646)
+- Lors de la création d’un fichier ouvert via le connecteur AEM Guides UUID dans l’instance de création XML Oxygen, le sélecteur d’attributs affiche uniquement les valeurs d’attribut du profil de dossier global. Les valeurs définies dans le profil au niveau du dossier appliqué au dossier du fichier ne s’affichent pas. (GUIDES-62204)
 
 ## Problèmes connus
 
